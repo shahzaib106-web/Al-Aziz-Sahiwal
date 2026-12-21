@@ -1,0 +1,57 @@
+"use client";
+
+import { useState } from "react";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+import type { MenuCategory, MenuItem } from "@/types/menu";
+import { DishCard } from "./dish-card";
+import { DishDialog } from "./dish-dialog";
+import { SectionHeading } from "@/components/ui/section-heading";
+
+export function SignaturesSection({
+  items,
+  allCategories
+}: {
+  items: MenuItem[];
+  allCategories: MenuCategory[];
+}) {
+  const [activeDish, setActiveDish] = useState<MenuItem | null>(null);
+  const featured = items.filter((i) => i.isFeatured);
+  const categoriesById = new Map(allCategories.map((c) => [c.id, c]));
+
+  const enriched = featured.map((item) => {
+    const cat = categoriesById.get(item.categoryId);
+    return cat ? { ...item, categoryNameEn: cat.nameEn, categorySlug: cat.slug } : item;
+  });
+
+  return (
+    <section id="signature-dishes" className="bg-brand-cream py-14 sm:py-20">
+      <div className="mx-auto max-w-site px-4 sm:px-6">
+        <SectionHeading
+          eyebrow="Customer Favourites"
+          eyebrowUr="ہمارے مشہور کھانے"
+          title="Signature Favourites"
+          subtitle={`Six house favourites to get you started — open the Menu page to browse all ${items.length} dishes across all 9 categories.`}
+        />
+
+        <div className="mt-12 grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-3">
+          {enriched.slice(0, 6).map((item) => (
+            <DishCard key={item.id} item={item} onSelect={setActiveDish} />
+          ))}
+        </div>
+
+        <div className="mt-12 text-center">
+          <Link
+            href="/menu"
+            data-testid="signatures-full-menu-cta"
+            className="inline-flex min-h-[50px] items-center gap-2 rounded-full bg-brand-red px-7 text-base font-bold text-white transition hover:bg-brand-red-dark"
+          >
+            Explore the Full Menu <ArrowRight className="h-4 w-4" />
+          </Link>
+        </div>
+      </div>
+
+      {activeDish ? <DishDialog item={activeDish} onClose={() => setActiveDish(null)} /> : null}
+    </section>
+  );
+}

@@ -1,0 +1,629 @@
+{
+  "MENU": [
+    {
+      "id": "desi",
+      "en": "Special Desi Murgh",
+      "ur": "اسپیشل دیسی مرغ",
+      "icon": "pot",
+      "main": true,
+      "desc": "Our signature: desi chicken cooked the Al Aziz way.",
+      "items": [
+        [
+          "d24",
+          "Al Aziz Special Desi Murgh Karahi",
+          "العزیز اسپیشل دیسی مرغ کڑاہی",
+          1900,
+          3700,
+          "karahi",
+          "Bestseller"
+        ],
+        [
+          "d25",
+          "Special Desi Murgh Shorba",
+          "اسپیشل دیسی مرغ شوربا",
+          1900,
+          3700
+        ],
+        [
+          "d26",
+          "Special Desi Murgh Shinwari",
+          "اسپیشل دیسی مرغ شنواری",
+          2000,
+          3900
+        ],
+        [
+          "d27",
+          "Desi Murgh Sulemani",
+          "دیسی مرغ سلیمانی",
+          2000,
+          3900
+        ]
+      ]
+    },
+    {
+      "id": "mutton",
+      "en": "Special Mutton",
+      "ur": "اسپیشل مٹن",
+      "icon": "pot",
+      "main": true,
+      "desc": "Tender mutton karahi and specialities.",
+      "items": [
+        [
+          "m15",
+          "Al Aziz Special Mutton Karahi",
+          "العزیز اسپیشل مٹن کڑاہی",
+          1900,
+          3700,
+          "family",
+          "Popular"
+        ],
+        [
+          "m16",
+          "Special Mutton Shinwari",
+          "اسپیشل مٹن شنواری",
+          2000,
+          3900
+        ],
+        [
+          "m17",
+          "Mutton Sulemani",
+          "مٹن سلیمانی",
+          2000,
+          3900
+        ],
+        [
+          "m18",
+          "Mutton Shahjahani",
+          "مٹن شاہجہانی",
+          1950,
+          3800
+        ],
+        [
+          "m19",
+          "Mutton White Karahi",
+          "مٹن وائٹ کڑاہی",
+          1950,
+          3800
+        ],
+        [
+          "m20",
+          "Mutton Kunna",
+          "مٹن کنہ",
+          1950,
+          3800
+        ],
+        [
+          "m21",
+          "Mutton Khabba",
+          "مٹن کھبا",
+          1950,
+          3800
+        ],
+        [
+          "m22",
+          "Mutton Rosh",
+          "مٹن روش",
+          0,
+          4100
+        ],
+        [
+          "m23",
+          "Mutton Raan",
+          "مٹن ران",
+          0,
+          4300
+        ]
+      ]
+    },
+    {
+      "id": "chicken",
+      "en": "Chicken Items",
+      "ur": "چکن آئٹم",
+      "icon": "pot",
+      "main": true,
+      "desc": "Karahi and handi favourites, made to order.",
+      "items": [
+        [
+          "c28",
+          "Al Aziz Special Chicken Karahi",
+          "العزیز اسپیشل چکن کڑاہی",
+          1150,
+          2200,
+          "karahi",
+          "Bestseller"
+        ],
+        [
+          "c29",
+          "Chicken White Karahi",
+          "چکن وائٹ کڑاہی",
+          1200,
+          2300
+        ],
+        [
+          "c30",
+          "Chicken Hari Mirch",
+          "چکن ہری مرچ",
+          1200,
+          2300
+        ],
+        [
+          "c31",
+          "Chicken Cheese Ghotala",
+          "چکن چیز گھٹالہ",
+          1100,
+          1950
+        ],
+        [
+          "c32",
+          "Chicken Jalfrezi",
+          "چکن جلفریزی",
+          0,
+          1300
+        ],
+        [
+          "c33",
+          "Bhuna Chicken",
+          "بھنا چکن",
+          1000,
+          1900
+        ],
+        [
+          "c34",
+          "Chicken Makhni Handi",
+          "چکن مکھنی ہانڈی",
+          1050,
+          1950
+        ],
+        [
+          "c35",
+          "Chicken Mughlai Handi",
+          "چکن مغلائی ہانڈی",
+          1050,
+          1950
+        ],
+        [
+          "c36",
+          "Chicken Nawabi Handi",
+          "چکن نوابی ہانڈی",
+          1050,
+          1950
+        ],
+        [
+          "c37",
+          "Chicken Green Chilli Handi",
+          "چکن گرین چلی ہانڈی",
+          1050,
+          1950
+        ],
+        [
+          "c38",
+          "Chicken Rajasthani Handi",
+          "چکن راجستھانی ہانڈی",
+          1050,
+          1950
+        ],
+        [
+          "c39",
+          "Chicken Chhajar",
+          "چکن ججر",
+          0,
+          1300
+        ],
+        [
+          "c40",
+          "Daal Makhni",
+          "دال مکھنی",
+          0,
+          400
+        ],
+        [
+          "c41",
+          "Shahi Daal",
+          "شاہی دال",
+          0,
+          650
+        ]
+      ]
+    },
+    {
+      "id": "beef",
+      "en": "Beef Special",
+      "ur": "بیف اسپیشل",
+      "icon": "pot",
+      "main": true,
+      "desc": "Slow-cooked beef specials.",
+      "items": [
+        [
+          "b42",
+          "Special Al Aziz Beef Karahi",
+          "اسپیشل العزیز بیف کڑاہی",
+          1400,
+          2700
+        ],
+        [
+          "b43",
+          "Beef Shinwari",
+          "بیف شنواری",
+          1500,
+          2900
+        ],
+        [
+          "b44",
+          "Beef Sulemani",
+          "بیف سلیمانی",
+          1500,
+          2900
+        ],
+        [
+          "b45",
+          "Beef Kunna",
+          "بیف کنہ",
+          1500,
+          2900
+        ]
+      ]
+    },
+    {
+      "id": "bbq",
+      "en": "BBQ",
+      "ur": "باربی کیو",
+      "icon": "skewer",
+      "main": true,
+      "desc": "Straight off the charcoal grill.",
+      "items": [
+        [
+          "q46",
+          "Special Malai Boti",
+          "اسپیشل ملائی بوٹی",
+          1000,
+          1900,
+          "bbq",
+          "Must try"
+        ],
+        [
+          "q47",
+          "Special Kasturi Boti",
+          "اسپیشل کستوری بوٹی",
+          1100,
+          2000,
+          "bbq"
+        ],
+        [
+          "q48",
+          "Chicken Tikka Boti",
+          "چکن تکہ بوٹی",
+          850,
+          1600,
+          "bbq"
+        ],
+        [
+          "q49",
+          "Qalmi Tikka (4 pcs)",
+          "قلمی تکہ 4 پیس",
+          0,
+          800
+        ],
+        [
+          "q50",
+          "Chicken Kabab",
+          "چکن کباب",
+          800,
+          1550,
+          "seekh"
+        ],
+        [
+          "q51",
+          "Chicken Reshmi Kabab",
+          "چکن ریشمی کباب",
+          1100,
+          1950
+        ],
+        [
+          "q52",
+          "Chicken Cheese Kabab",
+          "چکن چیز کباب",
+          1100,
+          1950
+        ],
+        [
+          "q53",
+          "Gola Kabab",
+          "گولہ کباب",
+          0,
+          1550
+        ],
+        [
+          "q54",
+          "Chicken Leg Piece",
+          "چکن لیگ پیس",
+          0,
+          380
+        ],
+        [
+          "q55",
+          "Chicken Chest Piece",
+          "چکن چیسٹ پیس",
+          0,
+          400
+        ]
+      ]
+    },
+    {
+      "id": "special",
+      "en": "Chicken Special",
+      "ur": "چکن اسپیشل",
+      "icon": "leg",
+      "main": true,
+      "desc": "Crispy, fried and Chinese-style chicken.",
+      "items": [
+        [
+          "s01",
+          "Chicken Dhaka",
+          "چکن ڈھاکہ",
+          0,
+          1250
+        ],
+        [
+          "s02",
+          "Chicken Pakora",
+          "چکن پکوڑہ",
+          700,
+          1400
+        ],
+        [
+          "s03",
+          "Butterfly Chicken",
+          "بٹر فلائی چکن",
+          0,
+          1250
+        ],
+        [
+          "s04",
+          "Drumsticks (4 pcs)",
+          "ڈرم اسٹک 4 پیس",
+          0,
+          1150
+        ],
+        [
+          "s05",
+          "Chicken Chilli Dry",
+          "چکن چلی ڈرائی",
+          800,
+          1500
+        ],
+        [
+          "s06",
+          "Jumbo Chicken",
+          "جمبو چکن",
+          0,
+          1399
+        ]
+      ]
+    },
+    {
+      "id": "rice",
+      "en": "Rice & Soups",
+      "ur": "رائس",
+      "icon": "rice",
+      "main": true,
+      "desc": "Biryani, pulao, fried rice and soups.",
+      "items": [
+        [
+          "r11",
+          "Chicken Biryani",
+          "چکن بریانی",
+          0,
+          800,
+          "biryani",
+          "Popular"
+        ],
+        [
+          "r12",
+          "Kabuli Pulao",
+          "قابلی پلاؤ",
+          0,
+          1950
+        ],
+        [
+          "r07",
+          "Chicken Fried Rice",
+          "چکن فرائیڈ رائس",
+          0,
+          900
+        ],
+        [
+          "r08",
+          "Chicken Masala Rice",
+          "چکن مصالحہ رائس",
+          0,
+          900
+        ],
+        [
+          "r09",
+          "Egg Fried Rice",
+          "ایگ فرائیڈ رائس",
+          0,
+          850
+        ],
+        [
+          "r10",
+          "Vegetable Rice",
+          "ویجیٹیبل رائس",
+          0,
+          850
+        ],
+        [
+          "r15",
+          "Chicken Manchurian",
+          "چکن منچورین",
+          0,
+          1400
+        ],
+        [
+          "r13",
+          "Hot & Sour Soup",
+          "ہاٹ اینڈ ساور سوپ",
+          0,
+          900,
+          null,
+          null,
+          "soup"
+        ],
+        [
+          "r14",
+          "Chicken Corn Soup",
+          "چکن کارن سوپ",
+          0,
+          900,
+          null,
+          null,
+          "soup"
+        ]
+      ]
+    },
+    {
+      "id": "tandoor",
+      "en": "Tandoor",
+      "ur": "تندور",
+      "icon": "naan",
+      "desc": "Fresh from the tandoor.",
+      "items": [
+        [
+          "t56",
+          "Special Roghni Naan",
+          "اسپیشل روغنی نان",
+          0,
+          90,
+          "naan"
+        ],
+        [
+          "t57",
+          "Garlic Naan",
+          "گارلک نان",
+          0,
+          130,
+          "naan"
+        ],
+        [
+          "t58",
+          "Tandoori Paratha",
+          "تندوری پراٹھا",
+          0,
+          100
+        ],
+        [
+          "t59",
+          "Roti per head + Raita + Salad",
+          "روٹی پر ہیڈ + رائتہ + سلاد",
+          0,
+          170
+        ]
+      ]
+    },
+    {
+      "id": "drinks",
+      "en": "Drinks & Dessert",
+      "ur": "کولڈ ڈرنک",
+      "icon": "glass",
+      "desc": "Cold drinks, chai and kheer.",
+      "items": [
+        [
+          "x60",
+          "Al Aziz Special Mint Margarita",
+          "العزیز اسپیشل منٹ مارگریٹا",
+          0,
+          200
+        ],
+        [
+          "x61",
+          "Fresh Lime",
+          "فریش لائم",
+          0,
+          150
+        ],
+        [
+          "x62",
+          "Regular Drink",
+          "ریگولر ڈرنک",
+          0,
+          70
+        ],
+        [
+          "x63",
+          "Tin Pack",
+          "ٹن پیک",
+          0,
+          120
+        ],
+        [
+          "x64",
+          "1.5 Litre Drink",
+          "1.5 لیٹر ڈرنک",
+          0,
+          210
+        ],
+        [
+          "x65",
+          "1.5 Litre Mineral Water",
+          "1.5 لیٹر منرل واٹر",
+          0,
+          120
+        ],
+        [
+          "x66",
+          "Special Chai",
+          "اسپیشل چائے",
+          0,
+          120
+        ],
+        [
+          "x67",
+          "Special Kheer",
+          "اسپیشل کھیر",
+          0,
+          200
+        ]
+      ]
+    }
+  ],
+  "EXTRAS": [
+    "t56",
+    "t57",
+    "t59",
+    "x62",
+    "x60"
+  ],
+  "SIGS": [
+    [
+      "d24",
+      "Our namesake: desi chicken in a rich, fragrant karahi."
+    ],
+    [
+      "q46",
+      "Creamy malai boti grilled over charcoal."
+    ],
+    [
+      "q50",
+      "Smoky chicken kababs off the coals."
+    ],
+    [
+      "r11",
+      "Layered rice with chicken and whole spices."
+    ],
+    [
+      "m15",
+      "The mutton karahi families order for celebrations."
+    ],
+    [
+      "t57",
+      "Soft tandoor naan with butter and garlic."
+    ]
+  ],
+  "HERO": [
+    "d24",
+    "q46",
+    "r11",
+    "q50",
+    "t57"
+  ]
+}

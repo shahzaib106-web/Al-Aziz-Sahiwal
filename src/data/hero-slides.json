@@ -1,0 +1,27 @@
+[
+  {
+    "dishId": "20000000-0000-4000-8000-000000000001",
+    "image": "/images/hero/karahi.webp",
+    "refCode": "d24"
+  },
+  {
+    "dishId": "20000000-0000-4000-8000-000000000032",
+    "image": "/images/hero/bbq.webp",
+    "refCode": "q46"
+  },
+  {
+    "dishId": "20000000-0000-4000-8000-000000000048",
+    "image": "/images/hero/biryani.webp",
+    "refCode": "r11"
+  },
+  {
+    "dishId": "20000000-0000-4000-8000-000000000036",
+    "image": "/images/hero/seekh.webp",
+    "refCode": "q50"
+  },
+  {
+    "dishId": "20000000-0000-4000-8000-000000000058",
+    "image": "/images/hero/naan.webp",
+    "refCode": "t57"
+  }
+]

@@ -1,0 +1,1828 @@
+{
+  "categories": [
+    {
+      "id": "10000000-0000-4000-8000-000000000001",
+      "nameEn": "Special Desi Murgh",
+      "nameUr": "اسپیشل دیسی مرغ",
+      "slug": "desi",
+      "description": "Our signature: desi chicken cooked the Al Aziz way.",
+      "sortOrder": 10,
+      "isActive": true
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000002",
+      "nameEn": "Special Mutton",
+      "nameUr": "اسپیشل مٹن",
+      "slug": "mutton",
+      "description": "Tender mutton karahi and specialities.",
+      "sortOrder": 20,
+      "isActive": true
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000003",
+      "nameEn": "Chicken Items",
+      "nameUr": "چکن آئٹم",
+      "slug": "chicken",
+      "description": "Karahi and handi favourites, made to order.",
+      "sortOrder": 30,
+      "isActive": true
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000004",
+      "nameEn": "Beef Special",
+      "nameUr": "بیف اسپیشل",
+      "slug": "beef",
+      "description": "Slow-cooked beef specials.",
+      "sortOrder": 40,
+      "isActive": true
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000005",
+      "nameEn": "BBQ",
+      "nameUr": "باربی کیو",
+      "slug": "bbq",
+      "description": "Straight off the charcoal grill.",
+      "sortOrder": 50,
+      "isActive": true
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000006",
+      "nameEn": "Chicken Special",
+      "nameUr": "چکن اسپیشل",
+      "slug": "special",
+      "description": "Crispy, fried and Chinese-style chicken.",
+      "sortOrder": 60,
+      "isActive": true
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000007",
+      "nameEn": "Rice & Soups",
+      "nameUr": "رائس",
+      "slug": "rice",
+      "description": "Biryani, pulao, fried rice and soups.",
+      "sortOrder": 70,
+      "isActive": true
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000008",
+      "nameEn": "Tandoor",
+      "nameUr": "تندور",
+      "slug": "tandoor",
+      "description": "Fresh from the tandoor.",
+      "sortOrder": 80,
+      "isActive": true
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000009",
+      "nameEn": "Drinks & Dessert",
+      "nameUr": "کولڈ ڈرنک",
+      "slug": "drinks",
+      "description": "Cold drinks, chai and kheer.",
+      "sortOrder": 90,
+      "isActive": true
+    }
+  ],
+  "items": [
+    {
+      "id": "20000000-0000-4000-8000-000000000001",
+      "categoryId": "10000000-0000-4000-8000-000000000001",
+      "categorySlug": "desi",
+      "categoryNameEn": "Special Desi Murgh",
+      "nameEn": "Al Aziz Special Desi Murgh Karahi",
+      "nameUr": "العزیز اسپیشل دیسی مرغ کڑاہی",
+      "description": "Our namesake: desi chicken in a rich, fragrant karahi.",
+      "imagePath": "/images/dishes/desi-karahi.webp",
+      "imageUrl": "/images/dishes/desi-karahi.webp",
+      "isAvailable": true,
+      "isFeatured": true,
+      "sortOrder": 10,
+      "badge": "Bestseller",
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 1900,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 3700,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000002",
+      "categoryId": "10000000-0000-4000-8000-000000000001",
+      "categorySlug": "desi",
+      "categoryNameEn": "Special Desi Murgh",
+      "nameEn": "Special Desi Murgh Shorba",
+      "nameUr": "اسپیشل دیسی مرغ شوربا",
+      "description": "Desi murgh simmered into a rich, comforting shorba.",
+      "imagePath": "/images/dishes/desi-shorba.webp",
+      "imageUrl": "/images/dishes/desi-shorba.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 20,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 1900,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 3700,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000003",
+      "categoryId": "10000000-0000-4000-8000-000000000001",
+      "categorySlug": "desi",
+      "categoryNameEn": "Special Desi Murgh",
+      "nameEn": "Special Desi Murgh Shinwari",
+      "nameUr": "اسپیشل دیسی مرغ شنواری",
+      "description": "Special desi murgh cooked in Shinwari-style karahi spices.",
+      "imagePath": "/images/dishes/desi-karahi.webp",
+      "imageUrl": "/images/dishes/desi-karahi.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 30,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 2000,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 3900,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000004",
+      "categoryId": "10000000-0000-4000-8000-000000000001",
+      "categorySlug": "desi",
+      "categoryNameEn": "Special Desi Murgh",
+      "nameEn": "Desi Murgh Sulemani",
+      "nameUr": "دیسی مرغ سلیمانی",
+      "description": "Desi murgh cooked Sulemani-style from our signature selection.",
+      "imagePath": "/images/dishes/desi-karahi.webp",
+      "imageUrl": "/images/dishes/desi-karahi.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 40,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 2000,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 3900,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000005",
+      "categoryId": "10000000-0000-4000-8000-000000000002",
+      "categorySlug": "mutton",
+      "categoryNameEn": "Special Mutton",
+      "nameEn": "Al Aziz Special Mutton Karahi",
+      "nameUr": "العزیز اسپیشل مٹن کڑاہی",
+      "description": "The mutton karahi families order for celebrations.",
+      "imagePath": "/images/dishes/mutton-karahi.webp",
+      "imageUrl": "/images/dishes/mutton-karahi.webp",
+      "isAvailable": true,
+      "isFeatured": true,
+      "sortOrder": 10,
+      "badge": "Popular",
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 1900,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 3700,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000006",
+      "categoryId": "10000000-0000-4000-8000-000000000002",
+      "categorySlug": "mutton",
+      "categoryNameEn": "Special Mutton",
+      "nameEn": "Special Mutton Shinwari",
+      "nameUr": "اسپیشل مٹن شنواری",
+      "description": "Mutton karahi prepared in the classic Shinwari style.",
+      "imagePath": "/images/dishes/mutton-karahi.webp",
+      "imageUrl": "/images/dishes/mutton-karahi.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 20,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 2000,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 3900,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000007",
+      "categoryId": "10000000-0000-4000-8000-000000000002",
+      "categorySlug": "mutton",
+      "categoryNameEn": "Special Mutton",
+      "nameEn": "Mutton Sulemani",
+      "nameUr": "مٹن سلیمانی",
+      "description": "Mutton cooked Sulemani-style with savoury spices.",
+      "imagePath": "/images/dishes/mutton-karahi.webp",
+      "imageUrl": "/images/dishes/mutton-karahi.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 30,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 2000,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 3900,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000008",
+      "categoryId": "10000000-0000-4000-8000-000000000002",
+      "categorySlug": "mutton",
+      "categoryNameEn": "Special Mutton",
+      "nameEn": "Mutton Shahjahani",
+      "nameUr": "مٹن شاہجہانی",
+      "description": "Shahjahani mutton curry from our Special Mutton menu.",
+      "imagePath": "/images/dishes/mutton-white.webp",
+      "imageUrl": "/images/dishes/mutton-white.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 40,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 1950,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 3800,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000009",
+      "categoryId": "10000000-0000-4000-8000-000000000002",
+      "categorySlug": "mutton",
+      "categoryNameEn": "Special Mutton",
+      "nameEn": "Mutton White Karahi",
+      "nameUr": "مٹن وائٹ کڑاہی",
+      "description": "Creamy white mutton karahi with warming spices.",
+      "imagePath": "/images/dishes/mutton-white.webp",
+      "imageUrl": "/images/dishes/mutton-white.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 50,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 1950,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 3800,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000010",
+      "categoryId": "10000000-0000-4000-8000-000000000002",
+      "categorySlug": "mutton",
+      "categoryNameEn": "Special Mutton",
+      "nameEn": "Mutton Kunna",
+      "nameUr": "مٹن کنہ",
+      "description": "Traditional Punjabi mutton kunna in rich gravy.",
+      "imagePath": "/images/dishes/mutton-karahi.webp",
+      "imageUrl": "/images/dishes/mutton-karahi.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 60,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 1950,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 3800,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000011",
+      "categoryId": "10000000-0000-4000-8000-000000000002",
+      "categorySlug": "mutton",
+      "categoryNameEn": "Special Mutton",
+      "nameEn": "Mutton Khabba",
+      "nameUr": "مٹن کھبا",
+      "description": "Tangy, aromatic mutton khabba from our special menu.",
+      "imagePath": "/images/dishes/mutton-white.webp",
+      "imageUrl": "/images/dishes/mutton-white.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 70,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 1950,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 3800,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000012",
+      "categoryId": "10000000-0000-4000-8000-000000000002",
+      "categorySlug": "mutton",
+      "categoryNameEn": "Special Mutton",
+      "nameEn": "Mutton Rosh",
+      "nameUr": "مٹن روش",
+      "description": "Mutton rosh slow-cooked to tender perfection.",
+      "imagePath": "/images/dishes/mutton-rosh.webp",
+      "imageUrl": "/images/dishes/mutton-rosh.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 80,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 4100,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000013",
+      "categoryId": "10000000-0000-4000-8000-000000000002",
+      "categorySlug": "mutton",
+      "categoryNameEn": "Special Mutton",
+      "nameEn": "Mutton Raan",
+      "nameUr": "مٹن ران",
+      "description": "Tender mutton raan roast served as a hearty portion.",
+      "imagePath": "/images/dishes/mutton-rosh.webp",
+      "imageUrl": "/images/dishes/mutton-rosh.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 90,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 4300,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000014",
+      "categoryId": "10000000-0000-4000-8000-000000000003",
+      "categorySlug": "chicken",
+      "categoryNameEn": "Chicken Items",
+      "nameEn": "Al Aziz Special Chicken Karahi",
+      "nameUr": "العزیز اسپیشل چکن کڑاہی",
+      "description": "Al Aziz Special Chicken Karahi, a signature dish from our menu.",
+      "imagePath": "/images/dishes/desi-karahi.webp",
+      "imageUrl": "/images/dishes/desi-karahi.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 10,
+      "badge": "Bestseller",
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 1150,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 2200,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000015",
+      "categoryId": "10000000-0000-4000-8000-000000000003",
+      "categorySlug": "chicken",
+      "categoryNameEn": "Chicken Items",
+      "nameEn": "Chicken White Karahi",
+      "nameUr": "چکن وائٹ کڑاہی",
+      "description": "Creamy chicken white karahi from our karahi favourites.",
+      "imagePath": "/images/dishes/chicken-white.webp",
+      "imageUrl": "/images/dishes/chicken-white.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 20,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 1200,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 2300,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000016",
+      "categoryId": "10000000-0000-4000-8000-000000000003",
+      "categorySlug": "chicken",
+      "categoryNameEn": "Chicken Items",
+      "nameEn": "Chicken Hari Mirch",
+      "nameUr": "چکن ہری مرچ",
+      "description": "Chicken cooked with fresh green chillies for extra heat.",
+      "imagePath": "/images/dishes/chicken-jalfrezi.webp",
+      "imageUrl": "/images/dishes/chicken-jalfrezi.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 30,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 1200,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 2300,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000017",
+      "categoryId": "10000000-0000-4000-8000-000000000003",
+      "categorySlug": "chicken",
+      "categoryNameEn": "Chicken Items",
+      "nameEn": "Chicken Cheese Ghotala",
+      "nameUr": "چکن چیز گھٹالہ",
+      "description": "Rich chicken curry finished with a cheesy touch.",
+      "imagePath": "/images/dishes/chicken-makhni.webp",
+      "imageUrl": "/images/dishes/chicken-makhni.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 40,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 1100,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 1950,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000018",
+      "categoryId": "10000000-0000-4000-8000-000000000003",
+      "categorySlug": "chicken",
+      "categoryNameEn": "Chicken Items",
+      "nameEn": "Chicken Jalfrezi",
+      "nameUr": "چکن جلفریزی",
+      "description": "Chicken Jalfrezi tossed with peppers and aromatic spices.",
+      "imagePath": "/images/dishes/chicken-jalfrezi.webp",
+      "imageUrl": "/images/dishes/chicken-jalfrezi.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 50,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 1300,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000019",
+      "categoryId": "10000000-0000-4000-8000-000000000003",
+      "categorySlug": "chicken",
+      "categoryNameEn": "Chicken Items",
+      "nameEn": "Bhuna Chicken",
+      "nameUr": "بھنا چکن",
+      "description": "Bhuna-style chicken cooked down with thick masala.",
+      "imagePath": "/images/dishes/desi-karahi.webp",
+      "imageUrl": "/images/dishes/desi-karahi.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 60,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 1000,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 1900,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000020",
+      "categoryId": "10000000-0000-4000-8000-000000000003",
+      "categorySlug": "chicken",
+      "categoryNameEn": "Chicken Items",
+      "nameEn": "Chicken Makhni Handi",
+      "nameUr": "چکن مکھنی ہانڈی",
+      "description": "Creamy makhni-style chicken handi from our kitchen.",
+      "imagePath": "/images/dishes/chicken-makhni.webp",
+      "imageUrl": "/images/dishes/chicken-makhni.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 70,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 1050,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 1950,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000021",
+      "categoryId": "10000000-0000-4000-8000-000000000003",
+      "categorySlug": "chicken",
+      "categoryNameEn": "Chicken Items",
+      "nameEn": "Chicken Mughlai Handi",
+      "nameUr": "چکن مغلائی ہانڈی",
+      "description": "Mild, aromatic Mughlai-style chicken handi.",
+      "imagePath": "/images/dishes/chicken-white.webp",
+      "imageUrl": "/images/dishes/chicken-white.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 80,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 1050,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 1950,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000022",
+      "categoryId": "10000000-0000-4000-8000-000000000003",
+      "categorySlug": "chicken",
+      "categoryNameEn": "Chicken Items",
+      "nameEn": "Chicken Nawabi Handi",
+      "nameUr": "چکن نوابی ہانڈی",
+      "description": "Nawabi-style chicken handi with a rich gravy.",
+      "imagePath": "/images/dishes/chicken-white.webp",
+      "imageUrl": "/images/dishes/chicken-white.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 90,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 1050,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 1950,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000023",
+      "categoryId": "10000000-0000-4000-8000-000000000003",
+      "categorySlug": "chicken",
+      "categoryNameEn": "Chicken Items",
+      "nameEn": "Chicken Green Chilli Handi",
+      "nameUr": "چکن گرین چلی ہانڈی",
+      "description": "Handi-style chicken curry with fresh green chillies.",
+      "imagePath": "/images/dishes/chicken-jalfrezi.webp",
+      "imageUrl": "/images/dishes/chicken-jalfrezi.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 100,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 1050,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 1950,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000024",
+      "categoryId": "10000000-0000-4000-8000-000000000003",
+      "categorySlug": "chicken",
+      "categoryNameEn": "Chicken Items",
+      "nameEn": "Chicken Rajasthani Handi",
+      "nameUr": "چکن راجستھانی ہانڈی",
+      "description": "Rajasthani-style chicken handi from our curry selection.",
+      "imagePath": "/images/dishes/chicken-jalfrezi.webp",
+      "imageUrl": "/images/dishes/chicken-jalfrezi.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 110,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 1050,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 1950,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000025",
+      "categoryId": "10000000-0000-4000-8000-000000000003",
+      "categorySlug": "chicken",
+      "categoryNameEn": "Chicken Items",
+      "nameEn": "Chicken Chhajar",
+      "nameUr": "چکن ججر",
+      "description": "Traditional chicken chhajar speciality from our menu.",
+      "imagePath": "/images/dishes/desi-karahi.webp",
+      "imageUrl": "/images/dishes/desi-karahi.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 120,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 1300,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000026",
+      "categoryId": "10000000-0000-4000-8000-000000000003",
+      "categorySlug": "chicken",
+      "categoryNameEn": "Chicken Items",
+      "nameEn": "Daal Makhni",
+      "nameUr": "دال مکھنی",
+      "description": "Slow-cooked daal makhni in a creamy style.",
+      "imagePath": "/images/dishes/daal.webp",
+      "imageUrl": "/images/dishes/daal.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 130,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 400,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000027",
+      "categoryId": "10000000-0000-4000-8000-000000000003",
+      "categorySlug": "chicken",
+      "categoryNameEn": "Chicken Items",
+      "nameEn": "Shahi Daal",
+      "nameUr": "شاہی دال",
+      "description": "Shahi daal prepared rich and smooth.",
+      "imagePath": "/images/dishes/daal.webp",
+      "imageUrl": "/images/dishes/daal.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 140,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 650,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000028",
+      "categoryId": "10000000-0000-4000-8000-000000000004",
+      "categorySlug": "beef",
+      "categoryNameEn": "Beef Special",
+      "nameEn": "Special Al Aziz Beef Karahi",
+      "nameUr": "اسپیشل العزیز بیف کڑاہی",
+      "description": "Beef karahi with Al Aziz's special flavour.",
+      "imagePath": "/images/dishes/beef-karahi.webp",
+      "imageUrl": "/images/dishes/beef-karahi.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 10,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 1400,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 2700,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000029",
+      "categoryId": "10000000-0000-4000-8000-000000000004",
+      "categorySlug": "beef",
+      "categoryNameEn": "Beef Special",
+      "nameEn": "Beef Shinwari",
+      "nameUr": "بیف شنواری",
+      "description": "Beef cooked Shinwari-style for a bold, savoury karahi.",
+      "imagePath": "/images/dishes/beef-karahi.webp",
+      "imageUrl": "/images/dishes/beef-karahi.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 20,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 1500,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 2900,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000030",
+      "categoryId": "10000000-0000-4000-8000-000000000004",
+      "categorySlug": "beef",
+      "categoryNameEn": "Beef Special",
+      "nameEn": "Beef Sulemani",
+      "nameUr": "بیف سلیمانی",
+      "description": "Beef Sulemani with balanced, savoury spices.",
+      "imagePath": "/images/dishes/beef-karahi.webp",
+      "imageUrl": "/images/dishes/beef-karahi.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 30,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 1500,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 2900,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000031",
+      "categoryId": "10000000-0000-4000-8000-000000000004",
+      "categorySlug": "beef",
+      "categoryNameEn": "Beef Special",
+      "nameEn": "Beef Kunna",
+      "nameUr": "بیف کنہ",
+      "description": "Slow-cooked beef kunna in thick gravy.",
+      "imagePath": "/images/dishes/beef-karahi.webp",
+      "imageUrl": "/images/dishes/beef-karahi.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 40,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 1500,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 2900,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000032",
+      "categoryId": "10000000-0000-4000-8000-000000000005",
+      "categorySlug": "bbq",
+      "categoryNameEn": "BBQ",
+      "nameEn": "Special Malai Boti",
+      "nameUr": "اسپیشل ملائی بوٹی",
+      "description": "Creamy malai boti grilled over charcoal.",
+      "imagePath": "/images/dishes/malai-boti.webp",
+      "imageUrl": "/images/dishes/malai-boti.webp",
+      "isAvailable": true,
+      "isFeatured": true,
+      "sortOrder": 10,
+      "badge": "Must try",
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 1000,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 1900,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000033",
+      "categoryId": "10000000-0000-4000-8000-000000000005",
+      "categorySlug": "bbq",
+      "categoryNameEn": "BBQ",
+      "nameEn": "Special Kasturi Boti",
+      "nameUr": "اسپیشل کستوری بوٹی",
+      "description": "Special kasturi boti grilled fresh from our BBQ kitchen.",
+      "imagePath": "/images/dishes/boti-platter.webp",
+      "imageUrl": "/images/dishes/boti-platter.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 20,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 1100,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 2000,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000034",
+      "categoryId": "10000000-0000-4000-8000-000000000005",
+      "categorySlug": "bbq",
+      "categoryNameEn": "BBQ",
+      "nameEn": "Chicken Tikka Boti",
+      "nameUr": "چکن تکہ بوٹی",
+      "description": "Chicken boti marinated in tikka spices and grilled.",
+      "imagePath": "/images/dishes/tikka-skewers.webp",
+      "imageUrl": "/images/dishes/tikka-skewers.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 30,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 850,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 1600,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000035",
+      "categoryId": "10000000-0000-4000-8000-000000000005",
+      "categorySlug": "bbq",
+      "categoryNameEn": "BBQ",
+      "nameEn": "Qalmi Tikka (4 pcs)",
+      "nameUr": "قلمی تکہ 4 پیس",
+      "description": "Four-piece portion of grilled qalmi tikka.",
+      "imagePath": "/images/dishes/tikka-boti.webp",
+      "imageUrl": "/images/dishes/tikka-boti.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 40,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 800,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000036",
+      "categoryId": "10000000-0000-4000-8000-000000000005",
+      "categorySlug": "bbq",
+      "categoryNameEn": "BBQ",
+      "nameEn": "Chicken Kabab",
+      "nameUr": "چکن کباب",
+      "description": "Smoky chicken kababs off the coals.",
+      "imagePath": "/images/dishes/seekh-kabab.webp",
+      "imageUrl": "/images/dishes/seekh-kabab.webp",
+      "isAvailable": true,
+      "isFeatured": true,
+      "sortOrder": 50,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 800,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 1550,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000037",
+      "categoryId": "10000000-0000-4000-8000-000000000005",
+      "categorySlug": "bbq",
+      "categoryNameEn": "BBQ",
+      "nameEn": "Chicken Reshmi Kabab",
+      "nameUr": "چکن ریشمی کباب",
+      "description": "Soft, creamy chicken reshmi kababs from the grill.",
+      "imagePath": "/images/dishes/malai-boti.webp",
+      "imageUrl": "/images/dishes/malai-boti.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 60,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 1100,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 1950,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000038",
+      "categoryId": "10000000-0000-4000-8000-000000000005",
+      "categorySlug": "bbq",
+      "categoryNameEn": "BBQ",
+      "nameEn": "Chicken Cheese Kabab",
+      "nameUr": "چکن چیز کباب",
+      "description": "Grilled chicken cheese kababs from our BBQ selection.",
+      "imagePath": "/images/dishes/seekh-kabab.webp",
+      "imageUrl": "/images/dishes/seekh-kabab.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 70,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 1100,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 1950,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000039",
+      "categoryId": "10000000-0000-4000-8000-000000000005",
+      "categorySlug": "bbq",
+      "categoryNameEn": "BBQ",
+      "nameEn": "Gola Kabab",
+      "nameUr": "گولہ کباب",
+      "description": "Round-shaped gola kababs from our charcoal grill.",
+      "imagePath": "/images/dishes/gola-kabab.webp",
+      "imageUrl": "/images/dishes/gola-kabab.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 80,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 1550,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000040",
+      "categoryId": "10000000-0000-4000-8000-000000000005",
+      "categorySlug": "bbq",
+      "categoryNameEn": "BBQ",
+      "nameEn": "Chicken Leg Piece",
+      "nameUr": "چکن لیگ پیس",
+      "description": "Charcoal-grilled chicken leg piece.",
+      "imagePath": "/images/dishes/tikka-boti.webp",
+      "imageUrl": "/images/dishes/tikka-boti.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 90,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 380,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000041",
+      "categoryId": "10000000-0000-4000-8000-000000000005",
+      "categorySlug": "bbq",
+      "categoryNameEn": "BBQ",
+      "nameEn": "Chicken Chest Piece",
+      "nameUr": "چکن چیسٹ پیس",
+      "description": "Charcoal-grilled chicken chest piece.",
+      "imagePath": "/images/dishes/tikka-boti.webp",
+      "imageUrl": "/images/dishes/tikka-boti.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 100,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 400,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000042",
+      "categoryId": "10000000-0000-4000-8000-000000000006",
+      "categorySlug": "special",
+      "categoryNameEn": "Chicken Special",
+      "nameEn": "Chicken Dhaka",
+      "nameUr": "چکن ڈھاکہ",
+      "description": "Crispy fried Chicken Dhaka from our Chicken Special menu.",
+      "imagePath": "/images/dishes/crispy-chicken-pieces.webp",
+      "imageUrl": "/images/dishes/crispy-chicken-pieces.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 10,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 1250,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000043",
+      "categoryId": "10000000-0000-4000-8000-000000000006",
+      "categorySlug": "special",
+      "categoryNameEn": "Chicken Special",
+      "nameEn": "Chicken Pakora",
+      "nameUr": "چکن پکوڑہ",
+      "description": "Golden, crunchy battered chicken pakoras.",
+      "imagePath": "/images/dishes/pakora.webp",
+      "imageUrl": "/images/dishes/pakora.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 20,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 700,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 1400,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000044",
+      "categoryId": "10000000-0000-4000-8000-000000000006",
+      "categorySlug": "special",
+      "categoryNameEn": "Chicken Special",
+      "nameEn": "Butterfly Chicken",
+      "nameUr": "بٹر فلائی چکن",
+      "description": "Crispy breaded boneless butterfly chicken.",
+      "imagePath": "/images/dishes/crispy-tenders.webp",
+      "imageUrl": "/images/dishes/crispy-tenders.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 30,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 1250,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000045",
+      "categoryId": "10000000-0000-4000-8000-000000000006",
+      "categorySlug": "special",
+      "categoryNameEn": "Chicken Special",
+      "nameEn": "Drumsticks (4 pcs)",
+      "nameUr": "ڈرم اسٹک 4 پیس",
+      "description": "Four golden-fried chicken drumsticks.",
+      "imagePath": "/images/dishes/drumsticks.webp",
+      "imageUrl": "/images/dishes/drumsticks.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 40,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 1150,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000046",
+      "categoryId": "10000000-0000-4000-8000-000000000006",
+      "categorySlug": "special",
+      "categoryNameEn": "Chicken Special",
+      "nameEn": "Chicken Chilli Dry",
+      "nameUr": "چکن چلی ڈرائی",
+      "description": "Chicken tossed in savoury sauce with peppers and green chillies.",
+      "imagePath": "/images/dishes/chilli-dry.webp",
+      "imageUrl": "/images/dishes/chilli-dry.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 50,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "half",
+          "pricePkr": 800,
+          "isAvailable": true
+        },
+        {
+          "portion": "full",
+          "pricePkr": 1500,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000047",
+      "categoryId": "10000000-0000-4000-8000-000000000006",
+      "categorySlug": "special",
+      "categoryNameEn": "Chicken Special",
+      "nameEn": "Jumbo Chicken",
+      "nameUr": "جمبو چکن",
+      "description": "Hearty portion of our crispy Jumbo Chicken special.",
+      "imagePath": "/images/dishes/crispy-chicken-pieces.webp",
+      "imageUrl": "/images/dishes/crispy-chicken-pieces.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 60,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 1399,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000048",
+      "categoryId": "10000000-0000-4000-8000-000000000007",
+      "categorySlug": "rice",
+      "categoryNameEn": "Rice & Soups",
+      "nameEn": "Chicken Biryani",
+      "nameUr": "چکن بریانی",
+      "description": "Layered rice with chicken and whole spices.",
+      "imagePath": "/images/dishes/biryani-photo.webp",
+      "imageUrl": "/images/dishes/biryani-photo.webp",
+      "isAvailable": true,
+      "isFeatured": true,
+      "sortOrder": 10,
+      "badge": "Popular",
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 800,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000049",
+      "categoryId": "10000000-0000-4000-8000-000000000007",
+      "categorySlug": "rice",
+      "categoryNameEn": "Rice & Soups",
+      "nameEn": "Kabuli Pulao",
+      "nameUr": "قابلی پلاؤ",
+      "description": "Aromatic Kabuli pulao with rice and tender meat.",
+      "imagePath": "/images/dishes/pulao.webp",
+      "imageUrl": "/images/dishes/pulao.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 20,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 1950,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000050",
+      "categoryId": "10000000-0000-4000-8000-000000000007",
+      "categorySlug": "rice",
+      "categoryNameEn": "Rice & Soups",
+      "nameEn": "Chicken Fried Rice",
+      "nameUr": "چکن فرائیڈ رائس",
+      "description": "Wok-tossed fried rice with chicken.",
+      "imagePath": "/images/dishes/fried-rice.webp",
+      "imageUrl": "/images/dishes/fried-rice.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 30,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 900,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000051",
+      "categoryId": "10000000-0000-4000-8000-000000000007",
+      "categorySlug": "rice",
+      "categoryNameEn": "Rice & Soups",
+      "nameEn": "Chicken Masala Rice",
+      "nameUr": "چکن مصالحہ رائس",
+      "description": "Rice tossed in savoury masala spices with chicken.",
+      "imagePath": "/images/dishes/fried-rice.webp",
+      "imageUrl": "/images/dishes/fried-rice.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 40,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 900,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000052",
+      "categoryId": "10000000-0000-4000-8000-000000000007",
+      "categorySlug": "rice",
+      "categoryNameEn": "Rice & Soups",
+      "nameEn": "Egg Fried Rice",
+      "nameUr": "ایگ فرائیڈ رائس",
+      "description": "Classic egg fried rice from our rice kitchen.",
+      "imagePath": "/images/dishes/fried-rice.webp",
+      "imageUrl": "/images/dishes/fried-rice.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 50,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 850,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000053",
+      "categoryId": "10000000-0000-4000-8000-000000000007",
+      "categorySlug": "rice",
+      "categoryNameEn": "Rice & Soups",
+      "nameEn": "Vegetable Rice",
+      "nameUr": "ویجیٹیبل رائس",
+      "description": "Fried rice tossed with assorted vegetables.",
+      "imagePath": "/images/dishes/fried-rice.webp",
+      "imageUrl": "/images/dishes/fried-rice.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 60,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 850,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000054",
+      "categoryId": "10000000-0000-4000-8000-000000000007",
+      "categorySlug": "rice",
+      "categoryNameEn": "Rice & Soups",
+      "nameEn": "Chicken Manchurian",
+      "nameUr": "چکن منچورین",
+      "description": "Saucy Indo-Chinese chicken Manchurian.",
+      "imagePath": "/images/dishes/manchurian.webp",
+      "imageUrl": "/images/dishes/manchurian.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 70,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 1400,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000055",
+      "categoryId": "10000000-0000-4000-8000-000000000007",
+      "categorySlug": "rice",
+      "categoryNameEn": "Rice & Soups",
+      "nameEn": "Hot & Sour Soup",
+      "nameUr": "ہاٹ اینڈ ساور سوپ",
+      "description": "Tangy, peppery hot & sour soup.",
+      "imagePath": "/images/dishes/hot-sour-soup.webp",
+      "imageUrl": "/images/dishes/hot-sour-soup.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 80,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 900,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000056",
+      "categoryId": "10000000-0000-4000-8000-000000000007",
+      "categorySlug": "rice",
+      "categoryNameEn": "Rice & Soups",
+      "nameEn": "Chicken Corn Soup",
+      "nameUr": "چکن کارن سوپ",
+      "description": "Mild, silky chicken and sweet corn soup.",
+      "imagePath": "/images/dishes/corn-soup.webp",
+      "imageUrl": "/images/dishes/corn-soup.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 90,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 900,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000057",
+      "categoryId": "10000000-0000-4000-8000-000000000008",
+      "categorySlug": "tandoor",
+      "categoryNameEn": "Tandoor",
+      "nameEn": "Special Roghni Naan",
+      "nameUr": "اسپیشل روغنی نان",
+      "description": "Soft roghni naan baked fresh in our tandoor.",
+      "imagePath": "/images/dishes/naan-photo.webp",
+      "imageUrl": "/images/dishes/naan-photo.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 10,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 90,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000058",
+      "categoryId": "10000000-0000-4000-8000-000000000008",
+      "categorySlug": "tandoor",
+      "categoryNameEn": "Tandoor",
+      "nameEn": "Garlic Naan",
+      "nameUr": "گارلک نان",
+      "description": "Soft tandoor naan with butter and garlic.",
+      "imagePath": "/images/dishes/naan-photo.webp",
+      "imageUrl": "/images/dishes/naan-photo.webp",
+      "isAvailable": true,
+      "isFeatured": true,
+      "sortOrder": 20,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 130,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000059",
+      "categoryId": "10000000-0000-4000-8000-000000000008",
+      "categorySlug": "tandoor",
+      "categoryNameEn": "Tandoor",
+      "nameEn": "Tandoori Paratha",
+      "nameUr": "تندوری پراٹھا",
+      "description": "Flaky, layered paratha fresh from our tandoor.",
+      "imagePath": "/images/dishes/paratha.webp",
+      "imageUrl": "/images/dishes/paratha.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 30,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 100,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000060",
+      "categoryId": "10000000-0000-4000-8000-000000000008",
+      "categorySlug": "tandoor",
+      "categoryNameEn": "Tandoor",
+      "nameEn": "Roti per head + Raita + Salad",
+      "nameUr": "روٹی پر ہیڈ + رائتہ + سلاد",
+      "description": "Fresh roti per guest, served with raita and salad.",
+      "imagePath": "/images/dishes/roti-meal.webp",
+      "imageUrl": "/images/dishes/roti-meal.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 40,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 170,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000061",
+      "categoryId": "10000000-0000-4000-8000-000000000009",
+      "categorySlug": "drinks",
+      "categoryNameEn": "Drinks & Dessert",
+      "nameEn": "Al Aziz Special Mint Margarita",
+      "nameUr": "العزیز اسپیشل منٹ مارگریٹا",
+      "description": "Chilled special mint margarita from our drinks menu.",
+      "imagePath": "/images/dishes/mint-margarita.webp",
+      "imageUrl": "/images/dishes/mint-margarita.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 10,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 200,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000062",
+      "categoryId": "10000000-0000-4000-8000-000000000009",
+      "categorySlug": "drinks",
+      "categoryNameEn": "Drinks & Dessert",
+      "nameEn": "Fresh Lime",
+      "nameUr": "فریش لائم",
+      "description": "Fresh lime drink served chilled.",
+      "imagePath": "/images/dishes/fresh-lime.webp",
+      "imageUrl": "/images/dishes/fresh-lime.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 20,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 150,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000063",
+      "categoryId": "10000000-0000-4000-8000-000000000009",
+      "categorySlug": "drinks",
+      "categoryNameEn": "Drinks & Dessert",
+      "nameEn": "Regular Drink",
+      "nameUr": "ریگولر ڈرنک",
+      "description": "Regular cold drink to complete your meal.",
+      "imagePath": "/images/dishes/cola-glass.webp",
+      "imageUrl": "/images/dishes/cola-glass.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 30,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 70,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000064",
+      "categoryId": "10000000-0000-4000-8000-000000000009",
+      "categorySlug": "drinks",
+      "categoryNameEn": "Drinks & Dessert",
+      "nameEn": "Tin Pack",
+      "nameUr": "ٹن پیک",
+      "description": "Chilled tin pack cold drink.",
+      "imagePath": "/images/dishes/cola-can.webp",
+      "imageUrl": "/images/dishes/cola-can.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 40,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 120,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000065",
+      "categoryId": "10000000-0000-4000-8000-000000000009",
+      "categorySlug": "drinks",
+      "categoryNameEn": "Drinks & Dessert",
+      "nameEn": "1.5 Litre Drink",
+      "nameUr": "1.5 لیٹر ڈرنک",
+      "description": "1.5 litre cold drink bottle.",
+      "imagePath": "/images/dishes/cola-bottle.webp",
+      "imageUrl": "/images/dishes/cola-bottle.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 50,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 210,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000066",
+      "categoryId": "10000000-0000-4000-8000-000000000009",
+      "categorySlug": "drinks",
+      "categoryNameEn": "Drinks & Dessert",
+      "nameEn": "1.5 Litre Mineral Water",
+      "nameUr": "1.5 لیٹر منرل واٹر",
+      "description": "1.5 litre bottle of mineral water.",
+      "imagePath": "/images/dishes/water.webp",
+      "imageUrl": "/images/dishes/water.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 60,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 120,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000067",
+      "categoryId": "10000000-0000-4000-8000-000000000009",
+      "categorySlug": "drinks",
+      "categoryNameEn": "Drinks & Dessert",
+      "nameEn": "Special Chai",
+      "nameUr": "اسپیشل چائے",
+      "description": "Our special house chai.",
+      "imagePath": "/images/dishes/chai.webp",
+      "imageUrl": "/images/dishes/chai.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 70,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 120,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000068",
+      "categoryId": "10000000-0000-4000-8000-000000000009",
+      "categorySlug": "drinks",
+      "categoryNameEn": "Drinks & Dessert",
+      "nameEn": "Special Kheer",
+      "nameUr": "اسپیشل کھیر",
+      "description": "Creamy special kheer to finish on a sweet note.",
+      "imagePath": "/images/dishes/kheer.webp",
+      "imageUrl": "/images/dishes/kheer.webp",
+      "isAvailable": true,
+      "isFeatured": false,
+      "sortOrder": 80,
+      "badge": null,
+      "prices": [
+        {
+          "portion": "single",
+          "pricePkr": 200,
+          "isAvailable": true
+        }
+      ],
+      "options": []
+    }
+  ],
+  "settings": {
+    "id": "30000000-0000-4000-8000-000000000001",
+    "restaurantNameUr": "العزیز ریسٹورنٹ ساہیوال",
+    "phonePrimary": "+923196526413",
+    "phoneSecondary": "+923026999154",
+    "whatsappNumber": "923196526413",
+    "address": "Near Royal Crystal Marquee, Multan Road, Sahiwal",
+    "openingHours": "Open daily · 12:00 PM – 12:00 AM",
+    "deliveryEnabled": true,
+    "deliveryFeePkr": null,
+    "minimumOrderPkr": 0
+  }
+}
