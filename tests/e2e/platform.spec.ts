@@ -120,6 +120,7 @@ test.describe("Al Aziz Restaurant — S09–S24 Browser E2E Scenarios", () => {
     await expect(slideshow).toHaveAttribute("data-active-index", "3");
     await page.getByTestId("hero-prev").click();
     await expect(slideshow).toHaveAttribute("data-active-index", "2");
+    await page.mouse.move(5, 5); // move pointer away from hero image so hover-pause stays off
 
     // Homepage is curated — category navigation cards + signature preview, NOT the 68-item full menu.
     await expect(page.locator("#menu-categories")).toBeVisible();
@@ -132,6 +133,53 @@ test.describe("Al Aziz Restaurant — S09–S24 Browser E2E Scenarios", () => {
     await expect(page.getByTestId("menu-search-input")).toHaveCount(0);
     await expect(page.locator("#our-story")).toHaveCount(0);
     await expect(page.locator("#gallery")).toHaveCount(0);
+
+    // Pictorial section on Home: compact 6-photo 3D strip (distinct from About's #gallery).
+    const pictorial = page.locator("#pictorial-gallery");
+    await expect(pictorial).toBeVisible();
+    await expect(pictorial).toHaveAttribute("data-testid", "pictorial-section");
+    await expect(page.getByTestId("pictorial-photo")).toHaveCount(6);
+    await expect
+      .poll(async () =>
+        page.getByTestId("pictorial-photo").evaluateAll((imgs) =>
+          imgs.every((el) => (el as HTMLImageElement).complete && (el as HTMLImageElement).naturalWidth > 0)
+        )
+      )
+      .toBe(true);
+
+    // Hero is cardless — no info/Order card below the floating image.
+    await expect(page.locator('[data-testid="hero-section"] [data-testid="hero-add-dish"]')).toHaveCount(0);
+
+    // 3D touch — tactile raised 3D button shadow present on hero CTA.
+    const orderBtnShadow = await page.getByTestId("hero-order-online").evaluate((el) => getComputedStyle(el).boxShadow);
+    expect(orderBtnShadow).not.toBe("none");
+
+    // Location section is on Home, immediately followed by the Testimonial carousel (in that order).
+    await expect(page.locator("#location")).toContainText("Multan Road");
+    await expect(page.locator("#location")).toContainText("A red-carpet welcome on Multan Road.");
+    const testimonials = page.getByTestId("testimonial-section");
+    await expect(testimonials).toBeVisible();
+    await expect(testimonials).toHaveAttribute("id", "testimonials");
+    const locationBeforeTestimonials = await page.evaluate(() => {
+      const loc = document.querySelector("#location");
+      const rev = document.querySelector("#testimonials");
+      if (!loc || !rev) return false;
+      return (loc.compareDocumentPosition(rev) & Node.DOCUMENT_POSITION_FOLLOWING) !== 0;
+    });
+    expect(locationBeforeTestimonials).toBe(true);
+
+    // Testimonial carousel format WITHOUT any buttons (no arrows, no dots) or links inside it.
+    await expect(testimonials.locator("button")).toHaveCount(0);
+    await expect(testimonials.locator('a[href]')).toHaveCount(0);
+    await expect(testimonials.locator('[data-testid="testimonial-card"]')).toHaveCount(6);
+
+    // Auto-slides on its own (CSS marquee animation runs under no-preference motion; mouse away from track).
+    await page.mouse.move(4, 2);
+    const track = page.getByTestId("testimonial-track");
+    const startX = await track.evaluate((el) => el.getBoundingClientRect().x);
+    await expect
+      .poll(async () => track.evaluate((el) => el.getBoundingClientRect().x), { timeout: 6000, intervals: [200, 300, 400] })
+      .not.toBe(startX);
 
     const ld = await page.locator('script[type="application/ld+json"]').first().textContent();
     const parsed = JSON.parse(ld || "{}");
@@ -161,10 +209,19 @@ test.describe("Al Aziz Restaurant — S09–S24 Browser E2E Scenarios", () => {
     await expect(page.locator("#why-us")).toContainText("Family dining hall");
     await expect(page.locator("#gallery figure")).toHaveCount(8);
 
-    // Location, hours & address live on Visit Us (/visit).
+    // Visit Us (/visit) also shows location, hours & address.
     await page.getByTestId("site-header").getByRole("link", { name: "Visit Us", exact: true }).click();
     await expect(page).toHaveURL(/\/visit$/);
     await expect(page.locator("#location")).toContainText("Multan Road");
+
+    // WhatsApp review composer is available on Visit Us (/visit) without fabricated testimonials.
+    await expect(page.getByTestId("reviews-section")).toBeVisible();
+    await page.getByTestId("review-star-5").click();
+    await expect(page.getByTestId("review-star-5")).toHaveAttribute("aria-pressed", "true");
+    await page.getByTestId("review-message").fill("Fresh and tasty food");
+    const reviewHref = await page.getByTestId("review-send-whatsapp").getAttribute("href");
+    expect(reviewHref?.startsWith("https://wa.me/923196526413?text=")).toBe(true);
+    expect(decodeURIComponent(reviewHref || "")).toContain("Fresh and tasty food");
   });
 
   test("S10 Mobile navigation — hamburger, 4 page links, touch targets and keyboard Escape", async ({ page }) => {

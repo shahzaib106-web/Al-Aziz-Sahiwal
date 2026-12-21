@@ -27,15 +27,16 @@ export default async function MenuPage({ searchParams }: MenuPageProps) {
     params.category && categories.some((c) => c.slug === params.category) ? params.category : "all";
 
   return (
-    <section className="bg-brand-cream py-14 sm:py-20">
+    <section className="bg-brand-cream py-6 sm:py-8">
       <div className="mx-auto max-w-site px-4 sm:px-6">
         <SectionHeading
+          compact
           eyebrow="Menu"
           eyebrowUr="العزیز ریسٹورنٹ ساہیوال"
           title="Al Aziz Complete Menu"
-          subtitle="Choose from our 9 menu categories. Only real portions and prices from our kitchen menu are listed."
+          subtitle="All 9 categories, 68 real dishes — real portions and prices only."
         />
-        <div className="mt-10">
+        <div className="mt-5">
           <MenuExplorer
             categories={categories}
             items={items}

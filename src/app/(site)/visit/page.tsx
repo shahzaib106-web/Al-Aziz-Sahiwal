@@ -3,6 +3,7 @@ import Link from "next/link";
 import { getPublicMenu } from "@/features/menu/data";
 import { LocationContactSection } from "@/components/home/home-sections";
 import { SectionHeading } from "@/components/ui/section-heading";
+import { ReviewsSection } from "@/components/home/reviews-section";
 
 export const dynamic = "force-dynamic";
 
@@ -22,9 +23,10 @@ export default async function VisitPage() {
   const { settings } = await getPublicMenu();
   return (
     <>
-      <section className="bg-brand-cream pb-2 pt-14 sm:pt-16">
+      <section className="bg-brand-cream pb-0 pt-6 sm:pt-8">
         <div className="mx-auto max-w-site px-4 sm:px-6">
           <SectionHeading
+            compact
             eyebrow="Visit Us"
             eyebrowUr="ہمارا پتہ اور رابطہ"
             title="Visit Al Aziz in Sahiwal"
@@ -39,7 +41,8 @@ export default async function VisitPage() {
         hours={settings.openingHours}
         whatsapp={settings.whatsappNumber}
       />
-      <section className="bg-white py-10 text-center">
+      <ReviewsSection whatsapp={settings.whatsappNumber} />
+      <section className="bg-white py-6 text-center">
         <p className="text-sm text-brand-muted">Rather order from home? All 68 real dishes are on our Menu page.</p>
         <Link
           href="/menu"

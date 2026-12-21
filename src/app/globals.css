@@ -102,6 +102,135 @@ section[id] {
   display: none;
 }
 
+/* ---------- 3D Touch Design System (tactile buttons, raised cards, depth shadows) ---------- */
+.btn-3d-red {
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.25),
+    0 4px 0 0 #7c070d,
+    0 10px 20px -10px rgba(124, 7, 13, 0.5);
+  transition: box-shadow 140ms ease, background-color 150ms ease;
+}
+.btn-3d-red:hover {
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.3),
+    0 5px 0 0 #7c070d,
+    0 14px 24px -10px rgba(124, 7, 13, 0.52);
+}
+.btn-3d-red:active {
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.18),
+    0 1px 0 0 #7c070d;
+}
+
+.btn-3d-light {
+  box-shadow:
+    inset 0 1px 0 0 #ffffff,
+    0 4px 0 0 #d6bfa0,
+    0 8px 16px -10px rgba(90, 40, 15, 0.22);
+  transition: box-shadow 140ms ease, border-color 150ms ease;
+}
+.btn-3d-light:hover {
+  box-shadow:
+    inset 0 1px 0 0 #ffffff,
+    0 5px 0 0 #d6bfa0,
+    0 12px 18px -10px rgba(90, 40, 15, 0.26);
+}
+.btn-3d-light:active {
+  box-shadow: 0 1px 0 0 #d6bfa0;
+}
+
+.btn-3d-yellow {
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.65),
+    0 4px 0 0 #c99f00,
+    0 8px 16px -10px rgba(60, 30, 0, 0.4);
+  transition: box-shadow 140ms ease;
+}
+.btn-3d-yellow:active {
+  box-shadow: 0 1px 0 0 #c99f00;
+}
+
+.card-3d {
+  background-color: #ffffff;
+  border: 1px solid #ecdcc8;
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.95),
+    inset 0 -2px 0 0 rgba(168, 62, 24, 0.06),
+    0 5px 0 -1px rgba(228, 204, 172, 0.65),
+    0 16px 30px -14px rgba(98, 28, 12, 0.24);
+  transition: box-shadow 220ms ease, transform 220ms ease, border-color 200ms ease;
+}
+
+.tile-3d-cream {
+  background-color: #fff8ee;
+  border: 1px solid #ecdcc8;
+  box-shadow:
+    inset 0 1px 0 0 #ffffff,
+    0 4px 0 -1px rgba(222, 195, 155, 0.8),
+    0 12px 22px -14px rgba(98, 28, 12, 0.22);
+  transition: box-shadow 200ms ease, border-color 180ms ease;
+}
+.tile-3d-cream:hover {
+  box-shadow:
+    inset 0 1px 0 0 #ffffff,
+    0 6px 0 -1px rgba(222, 195, 155, 0.85),
+    0 18px 28px -14px rgba(98, 28, 12, 0.28);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .card-3d-tilt:hover {
+    transform: perspective(950px) rotateX(4deg) rotateY(-5deg) translateY(-3px);
+    box-shadow:
+      inset 0 1px 0 0 rgba(255, 255, 255, 0.95),
+      inset 0 -2px 0 0 rgba(168, 62, 24, 0.06),
+      0 10px 0 -2px rgba(228, 204, 172, 0.7),
+      0 28px 40px -18px rgba(98, 28, 12, 0.32);
+    border-color: rgba(217, 20, 29, 0.35);
+  }
+}
+
+/* Hero floating 3D cutout illusion — levitating platter + soft ground shadow underneath */
+.hero-ground-shadow {
+  background: radial-gradient(ellipse at center, rgba(92, 32, 12, 0.34) 0%, rgba(92, 32, 12, 0) 72%);
+}
+@keyframes heroFloat3D {
+  0%, 100% {
+    transform: perspective(1000px) rotateY(-8deg) rotateX(4deg) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: perspective(1000px) rotateY(8deg) rotateX(4deg) translate3d(0, -9px, 0);
+  }
+}
+@keyframes heroShadowPulse {
+  0%, 100% { transform: translateX(-50%) scale(1); opacity: 0.95; }
+  50% { transform: translateX(-50%) scale(0.88); opacity: 0.7; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero-3d-float-anim {
+    animation: heroFloat3D 7s ease-in-out infinite;
+  }
+  .hero-ground-shadow-anim {
+    animation: heroShadowPulse 7s ease-in-out infinite;
+  }
+}
+
+/* Auto-sliding testimonial marquee — no buttons needed */
+@keyframes testimonialMarquee {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(-50%, 0, 0); }
+}
+.testimonial-marquee-track {
+  will-change: transform;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .testimonial-marquee-track {
+    animation: testimonialMarquee 44s linear infinite;
+  }
+}
+.testimonial-marquee-track:hover {
+  animation-play-state: paused;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

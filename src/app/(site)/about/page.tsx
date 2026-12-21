@@ -19,9 +19,10 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <>
-      <section className="bg-brand-red-deep py-16 text-white sm:py-20">
+      <section className="bg-brand-red-deep py-7 text-white sm:py-9">
         <div className="mx-auto max-w-site px-4 sm:px-6">
           <SectionHeading
+            compact
             dark
             eyebrow="About Us"
             eyebrowUr={BRAND.taglineUr}
@@ -35,22 +36,22 @@ export default function AboutPage() {
       <WhyChooseUsSection />
       <GallerySection />
 
-      <section className="bg-white py-16 text-center">
+      <section className="bg-white py-7 text-center">
         <div className="mx-auto max-w-2xl px-4">
-          <h2 className="font-serif text-3xl font-semibold text-brand-ink">Come hungry, leave family.</h2>
-          <p className="mt-3 text-brand-muted">
+          <h2 className="font-serif text-2xl font-semibold text-brand-ink">Come hungry, leave family.</h2>
+          <p className="mt-2 text-sm text-brand-muted">
             Visit our family dining hall on Multan Road or order karahi and BBQ straight to your home.
           </p>
-          <div className="mt-7 flex flex-wrap justify-center gap-3">
+          <div className="mt-4 flex flex-wrap justify-center gap-3">
             <Link
               href="/menu"
-              className="inline-flex min-h-[48px] items-center rounded-full bg-brand-red px-7 text-sm font-bold text-white"
+              className="inline-flex min-h-[44px] items-center rounded-full bg-brand-red px-7 text-sm font-bold text-white"
             >
               View Full Menu &amp; Order
             </Link>
             <Link
               href="/visit"
-              className="inline-flex min-h-[48px] items-center rounded-full border-2 border-brand-red px-7 text-sm font-bold text-brand-red"
+              className="inline-flex min-h-[44px] items-center rounded-full border-2 border-brand-red px-7 text-sm font-bold text-brand-red"
             >
               Visit Us
             </Link>

@@ -25,28 +25,29 @@ export function SignaturesSection({
   });
 
   return (
-    <section id="signature-dishes" className="bg-brand-cream py-14 sm:py-20">
+    <section id="signature-dishes" className="bg-brand-cream py-7 sm:py-10">
       <div className="mx-auto max-w-site px-4 sm:px-6">
         <SectionHeading
+          compact
           eyebrow="Customer Favourites"
           eyebrowUr="ہمارے مشہور کھانے"
           title="Signature Favourites"
-          subtitle={`Six house favourites to get you started — open the Menu page to browse all ${items.length} dishes across all 9 categories.`}
+          subtitle={`Six favourites from our kitchen — browse all ${items.length} dishes on the Menu page.`}
         />
 
-        <div className="mt-12 grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
           {enriched.slice(0, 6).map((item) => (
             <DishCard key={item.id} item={item} onSelect={setActiveDish} />
           ))}
         </div>
 
-        <div className="mt-12 text-center">
+        <div className="mt-5 text-center">
           <Link
             href="/menu"
             data-testid="signatures-full-menu-cta"
-            className="inline-flex min-h-[50px] items-center gap-2 rounded-full bg-brand-red px-7 text-base font-bold text-white transition hover:bg-brand-red-dark"
+            className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-brand-red px-6 text-sm font-bold text-white transition hover:bg-brand-red-dark"
           >
-            Explore the Full Menu <ArrowRight className="h-4 w-4" />
+            Explore the Full Menu <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </Link>
         </div>
       </div>

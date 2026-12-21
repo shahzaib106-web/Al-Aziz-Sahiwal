@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import type { MenuCategory, MenuItem } from "@/types/menu";
 import { SectionHeading } from "@/components/ui/section-heading";
 
@@ -19,27 +19,27 @@ export function CategoryGridSection({
     <section
       id="menu-categories"
       data-testid="menu-categories-section"
-      className="bg-white py-14 sm:py-20"
+      className="bg-white py-6 sm:py-8"
     >
       <div className="mx-auto max-w-site px-4 sm:px-6">
-        <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+        <div className="flex flex-wrap items-center justify-between gap-3">
           <SectionHeading
             align="left"
+            compact
             eyebrow="Menu Categories"
-            eyebrowUr="مینو کیٹیگریز"
+            eyebrowUr="مینو"
             title="Choose What You're Craving"
-            subtitle="Jump straight to a category on our Menu page, or open the full menu with every real price."
           />
           <Link
             href="/menu"
             data-testid="home-full-menu-cta"
-            className="inline-flex min-h-[48px] shrink-0 items-center justify-center gap-2 self-start rounded-full bg-brand-red px-6 text-sm font-bold text-white shadow-sm transition hover:bg-brand-red-dark lg:self-auto"
+            className="btn-3d-red inline-flex min-h-[40px] items-center gap-1.5 rounded-full bg-brand-red px-4 text-xs font-bold text-white hover:bg-brand-red-dark sm:text-sm"
           >
-            Full Menu ({items.length} Dishes) <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            Full Menu ({items.length}) <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
           </Link>
         </div>
 
-        <div className="mt-10 grid grid-cols-1 gap-4 min-[420px]:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-4 grid grid-cols-3 gap-2 sm:gap-3">
           {activeCategories.map((cat) => {
             const catItems = items.filter((i) => i.categorySlug === cat.slug);
             const thumb = catItems[0]?.imageUrl || "/images/dishes/desi-karahi.webp";
@@ -48,31 +48,27 @@ export function CategoryGridSection({
                 key={cat.id}
                 href={`/menu?category=${cat.slug}`}
                 data-testid={`home-category-${cat.slug}`}
-                className="group flex items-center gap-4 rounded-2xl border border-brand-line bg-brand-cream/60 p-3.5 shadow-sm transition hover:-translate-y-0.5 hover:border-brand-red hover:bg-brand-cream sm:p-4"
+                className="tile-3d-cream group flex min-w-0 flex-col items-center justify-center gap-1.5 rounded-xl p-2 text-center hover:border-brand-red sm:flex-row sm:justify-start sm:gap-3 sm:p-2.5 sm:text-left"
               >
-                <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-xl bg-[#f8efe2] sm:h-24 sm:w-24">
+                <div className="relative h-11 w-11 shrink-0 overflow-hidden rounded-full bg-white ring-1 ring-brand-line sm:h-14 sm:w-14 sm:rounded-lg">
                   <Image
                     src={thumb}
                     alt={cat.nameEn}
                     fill
-                    sizes="96px"
+                    sizes="56px"
                     className="object-cover transition duration-300 group-hover:scale-105"
                   />
                 </div>
-                <div className="min-w-0 flex-1">
-                  <div className="flex items-start justify-between gap-2">
-                    <h3 className="font-serif text-lg font-semibold leading-snug text-brand-ink group-hover:text-brand-red sm:text-xl">
-                      {cat.nameEn}
-                    </h3>
-                    <ArrowUpRight
-                      className="mt-0.5 h-4 w-4 shrink-0 text-brand-muted transition group-hover:text-brand-red"
-                      aria-hidden="true"
-                    />
-                  </div>
-                  <p dir="rtl" lang="ur" className="font-urdu text-base leading-relaxed text-brand-red-deep">
+                <div className="min-w-0 w-full">
+                  <h3 className="font-serif text-[11px] font-semibold leading-tight text-brand-ink group-hover:text-brand-red sm:text-sm sm:leading-snug">
+                    {cat.nameEn}
+                  </h3>
+                  <p dir="rtl" lang="ur" className="mt-0.5 hidden font-urdu text-xs leading-snug text-brand-red-deep sm:block">
                     {cat.nameUr}
                   </p>
-                  <p className="mt-0.5 text-xs font-semibold text-brand-muted">{catItems.length} dishes</p>
+                  <p className="mt-0.5 hidden text-[10px] font-semibold text-brand-muted sm:block">
+                    {catItems.length} dishes
+                  </p>
                 </div>
               </Link>
             );

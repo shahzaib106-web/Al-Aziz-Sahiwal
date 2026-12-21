@@ -3,7 +3,9 @@ import { getPublicMenu } from "@/features/menu/data";
 import { HeroSection } from "@/components/hero/hero-section";
 import { SignaturesSection } from "@/components/menu/signatures-section";
 import { CategoryGridSection } from "@/components/home/category-grid";
-import { HomeCtaBanner } from "@/components/home/home-cta-banner";
+import { LocationContactSection, OnlineOrderingSection } from "@/components/home/home-sections";
+import { TestimonialCarousel } from "@/components/home/testimonial-carousel";
+import { PictorialSection } from "@/components/home/pictorial-section";
 
 export const dynamic = "force-dynamic";
 
@@ -15,14 +17,23 @@ export const metadata: Metadata = {
 };
 
 export default async function HomePage() {
-  const { categories, items } = await getPublicMenu();
+  const { categories, items, settings } = await getPublicMenu();
 
   return (
     <>
       <HeroSection items={items} />
       <CategoryGridSection categories={categories} items={items} />
       <SignaturesSection items={items} allCategories={categories} />
-      <HomeCtaBanner />
+      <OnlineOrderingSection compact />
+      <PictorialSection />
+      <LocationContactSection
+        address={settings.address}
+        phonePrimary={settings.phonePrimary}
+        phoneSecondary={settings.phoneSecondary}
+        hours={settings.openingHours}
+        whatsapp={settings.whatsappNumber}
+      />
+      <TestimonialCarousel />
     </>
   );
 }

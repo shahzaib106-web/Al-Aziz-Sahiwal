@@ -7,6 +7,7 @@ interface SectionHeadingProps {
   subtitle?: string;
   align?: "left" | "center";
   dark?: boolean;
+  compact?: boolean;
   className?: string;
 }
 
@@ -17,12 +18,13 @@ export function SectionHeading({
   subtitle,
   align = "center",
   dark = false,
+  compact = false,
   className
 }: SectionHeadingProps) {
   return (
     <div
       className={cn(
-        "max-w-3xl",
+        compact ? "max-w-2xl" : "max-w-3xl",
         align === "center" ? "mx-auto text-center" : "text-left",
         className
       )}
@@ -30,14 +32,16 @@ export function SectionHeading({
       {eyebrow || eyebrowUr ? (
         <div
           className={cn(
-            "mb-3 flex flex-wrap items-center gap-3",
+            "flex flex-wrap items-center gap-2",
+            compact ? "mb-1.5" : "mb-3 gap-3",
             align === "center" ? "justify-center" : "justify-start"
           )}
         >
           {eyebrow ? (
             <span
               className={cn(
-                "inline-flex items-center rounded-full px-3.5 py-1 text-xs font-bold uppercase tracking-[0.18em]",
+                "inline-flex items-center rounded-full font-bold uppercase",
+                compact ? "px-2.5 py-0.5 text-[10px] tracking-[0.12em]" : "px-3.5 py-1 text-xs tracking-[0.18em]",
                 dark
                   ? "bg-white/10 text-brand-yellow"
                   : "bg-brand-red/10 text-brand-red-dark"
@@ -51,7 +55,8 @@ export function SectionHeading({
               dir="rtl"
               lang="ur"
               className={cn(
-                "font-urdu text-base",
+                "font-urdu",
+                compact ? "text-xs sm:text-sm" : "text-base",
                 dark ? "text-brand-yellow/90" : "text-brand-red-dark"
               )}
             >
@@ -62,14 +67,20 @@ export function SectionHeading({
       ) : null}
       <h2
         className={cn(
-          "font-serif text-3xl font-semibold leading-[1.12] tracking-tight sm:text-4xl lg:text-5xl",
+          "font-serif font-semibold tracking-tight",
+          compact ? "text-xl leading-[1.18] sm:text-3xl" : "text-3xl leading-[1.12] sm:text-4xl lg:text-5xl",
           dark ? "text-white" : "text-brand-ink"
         )}
       >
         {title}
       </h2>
       {subtitle ? (
-        <p className={cn("mt-4 text-base leading-relaxed sm:text-lg", dark ? "text-white/80" : "text-brand-muted")}>
+        <p
+          className={cn(
+            compact ? "mt-1.5 text-xs leading-snug sm:text-sm" : "mt-4 text-base leading-relaxed sm:text-lg",
+            dark ? "text-white/80" : "text-brand-muted"
+          )}
+        >
           {subtitle}
         </p>
       ) : null}

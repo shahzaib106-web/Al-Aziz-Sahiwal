@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { SiteHeader } from "@/components/layout/site-header";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { CartDrawer } from "@/components/cart/cart-drawer";
+import { FloatingWhatsApp } from "@/components/layout/floating-whatsapp";
 import { getPublicMenu } from "@/features/menu/data";
 import { buildRestaurantJsonLd } from "@/lib/seo";
 
@@ -23,6 +24,7 @@ export default async function SiteLayout({ children }: { children: ReactNode }) 
       <main className="flex-1">{children}</main>
       <SiteFooter settings={settings} />
       <CartDrawer />
+      <FloatingWhatsApp whatsapp={settings.whatsappNumber} />
     </div>
   );
 }

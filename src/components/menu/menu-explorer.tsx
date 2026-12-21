@@ -53,7 +53,7 @@ export function MenuExplorer({ categories, items, initialCategory = "all", idPre
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search dishes — karahi, mutton, چکن, بریانی..."
-            className="min-h-[52px] w-full rounded-full border-2 border-brand-line bg-white py-3 pl-12 pr-12 text-base text-brand-ink shadow-sm placeholder:text-brand-muted/80 focus:border-brand-red focus:outline-none"
+            className="min-h-[44px] w-full rounded-full border-2 border-brand-line bg-white py-3 pl-12 pr-12 text-base text-brand-ink shadow-sm placeholder:text-brand-muted/80 focus:border-brand-red focus:outline-none"
           />
           {query ? (
             <button
@@ -113,7 +113,7 @@ export function MenuExplorer({ categories, items, initialCategory = "all", idPre
       <p
         data-testid="menu-results-count"
         aria-live="polite"
-        className="mb-5 text-center text-sm font-semibold text-brand-muted"
+        className="mb-4 text-center text-xs font-semibold text-brand-muted sm:text-sm"
       >
         Showing {filteredItems.length} of {items.length} dishes
         {selectedCategory !== "all"
@@ -137,7 +137,7 @@ export function MenuExplorer({ categories, items, initialCategory = "all", idPre
           </button>
         </div>
       ) : (
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 sm:gap-3.5 lg:grid-cols-3 xl:grid-cols-4">
           {filteredItems.map((item) => (
             <DishCard key={item.id} item={item} onSelect={setActiveDish} />
           ))}
