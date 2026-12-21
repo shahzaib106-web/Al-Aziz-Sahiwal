@@ -192,6 +192,8 @@ Note: `0004` is an explicit numbered migration so cloud SQL Editor / Management 
 
 ## 6. Supabase Setup — Path B: Shared Project Isolated in `al_aziz`
 
+> **Quick starter:** For a ready-to-paste single SQL file for schema `al_aziz` and step-by-step instructions for Vercel/GitHub setup, see [`DATABASE_SETUP.md`](DATABASE_SETUP.md) and [`supabase/setup-al_aziz.sql`](supabase/setup-al_aziz.sql).
+
 Use this when Al Aziz shares a Supabase project with another application — **the live deployment in this workspace does exactly this** on Supabase project `svnbkrosubdjwamhvklp`, where **POS runs in `public`** and **Al Aziz lives entirely in schema `al_aziz`**.
 
 ### Golden rules of shared-project isolation
