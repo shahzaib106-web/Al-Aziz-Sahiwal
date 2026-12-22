@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Beef, Bike, Clock, Flame, Home, MapPin, Phone, ShoppingBag, Store, UtensilsCrossed } from "lucide-react";
 import { BRAND } from "@/lib/constants/brand";
 import { SectionHeading } from "@/components/ui/section-heading";
+import { Reveal } from "@/components/ui/scroll-reveal";
 import { telHref } from "@/lib/utils";
 
 export function OnlineOrderingSection({ compact = false }: { compact?: boolean }) {
@@ -39,10 +40,10 @@ export function OnlineOrderingSection({ compact = false }: { compact?: boolean }
             subtitle="Home delivery, takeaway or dine-in — confirmed with us on WhatsApp."
           />
           <div className="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-3 sm:gap-3">
-            {steps.map((step) => (
+            {steps.map((step, idx) => (
+              <Reveal key={step.title} className="h-full min-w-0" variant="up" delay={idx * 0.12}>
               <div
-                key={step.title}
-                className="tile-3d-cream flex items-center gap-3 rounded-xl p-3"
+                className="tile-3d-cream flex h-full items-center gap-3 rounded-xl p-3"
               >
                 <div className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-red text-white shadow-[0_3px_0_0_#7c070d]">
                   <step.icon className="h-5 w-5" aria-hidden="true" />
@@ -52,6 +53,7 @@ export function OnlineOrderingSection({ compact = false }: { compact?: boolean }
                   <p className="mt-0.5 text-xs leading-snug text-brand-muted">{step.compactText}</p>
                 </div>
               </div>
+              </Reveal>
             ))}
           </div>
           <div className="mt-4 flex flex-wrap justify-center gap-3">
@@ -80,14 +82,16 @@ export function OnlineOrderingSection({ compact = false }: { compact?: boolean }
           subtitle="Home delivery, takeaway or dine in — order from home and confirm directly with our restaurant team on WhatsApp."
         />
         <div className="mt-5 grid gap-3 sm:grid-cols-3 sm:gap-4">
-          {steps.map((step) => (
-            <div key={step.title} className="rounded-xl border border-white/15 bg-white/10 p-4">
+          {steps.map((step, idx) => (
+            <Reveal key={step.title} className="h-full min-w-0" variant="up" delay={idx * 0.12}>
+            <div className="h-full rounded-xl border border-white/15 bg-white/10 p-4">
               <div className="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-brand-yellow text-brand-ink">
                 <step.icon className="h-4 w-4" aria-hidden="true" />
               </div>
               <h3 className="mt-2.5 font-serif text-lg font-semibold text-white">{step.title}</h3>
               <p className="mt-1 text-xs leading-relaxed text-white/85 sm:text-sm">{step.text}</p>
             </div>
+            </Reveal>
           ))}
         </div>
         <div className="mt-5 flex flex-wrap justify-center gap-3">
@@ -113,34 +117,38 @@ export function StorySection() {
   return (
     <section id="our-story" className="bg-brand-cream py-8 sm:py-10">
       <div className="mx-auto grid max-w-site items-center gap-6 px-4 sm:px-6 lg:grid-cols-2">
-        <div className="grid grid-cols-2 gap-3">
-          <div className="relative aspect-square w-full overflow-hidden rounded-2xl bg-[#f8efe2]">
-            <Image
-              src="/images/restaurant/family-spread.webp"
-              alt="A family spread of karahis and breads from Al Aziz"
-              fill
-              sizes="(max-width: 1024px) 50vw, 300px"
-              className="object-cover"
-            />
-          </div>
-          <div className="flex flex-col overflow-hidden rounded-2xl border border-brand-line bg-white">
-            <div className="relative aspect-square w-full">
-              <Image
-                src="/images/restaurant/multan-road-building.jpg"
-                alt="Al Aziz Hotel building on Multan Road, Sahiwal"
-                fill
-                sizes="(max-width: 1024px) 50vw, 300px"
-                className="object-cover"
-              />
-            </div>
-          </div>
-          <p className="col-span-2 text-center text-[11px] font-semibold text-brand-red-dark">
-            Our Sahiwal home · Al Aziz Hotel, Multan Road
-          </p>
-        </div>
+        <Reveal variant="photo" className="min-w-0">
+          <div className="grid grid-cols-2 gap-3">
+                    <div className="relative aspect-square w-full overflow-hidden rounded-2xl bg-[#f8efe2]">
+                      <Image
+                        src="/images/restaurant/family-spread.webp"
+                        alt="A family spread of karahis and breads from Al Aziz"
+                        fill
+                        sizes="(max-width: 1024px) 50vw, 300px"
+                        className="object-cover"
+                      />
+                    </div>
+                    <div className="flex flex-col overflow-hidden rounded-2xl border border-brand-line bg-white">
+                      <div className="relative aspect-square w-full">
+                        <Image
+                          src="/images/restaurant/multan-road-building.jpg"
+                          alt="Al Aziz Hotel building on Multan Road, Sahiwal"
+                          fill
+                          sizes="(max-width: 1024px) 50vw, 300px"
+                          className="object-cover"
+                        />
+                      </div>
+                    </div>
+                    <p className="col-span-2 text-center text-[11px] font-semibold text-brand-red-dark">
+                      Our Sahiwal home · Al Aziz Hotel, Multan Road
+                    </p>
+                  </div>
+        </Reveal>
 
+        <Reveal variant="up" delay={0.1} className="min-w-0">
         <div>
           <SectionHeading
+            animate={false}
             align="left"
             compact
             eyebrow="Our Story"
@@ -176,6 +184,7 @@ export function StorySection() {
             Browse Our Menu
           </Link>
         </div>
+        </Reveal>
       </div>
     </section>
   );
@@ -200,14 +209,16 @@ export function WhyChooseUsSection() {
           subtitle="Honest ingredients and portions on Multan Road."
         />
         <div className="mt-4 grid grid-cols-2 gap-2.5 sm:gap-3 lg:grid-cols-4">
-          {perks.map((p) => (
-            <div key={p.title} className="card-3d rounded-xl p-3 sm:p-4">
+          {perks.map((p, idx) => (
+            <Reveal key={p.title} className="h-full min-w-0" variant="up" delay={idx * 0.09}>
+            <div className="card-3d h-full rounded-xl p-3 sm:p-4">
               <div className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-brand-red/10 text-brand-red">
                 <p.icon className="h-4 w-4" aria-hidden="true" />
               </div>
               <h3 className="mt-2 font-serif text-sm font-semibold text-brand-ink sm:text-base">{p.title}</h3>
               <p className="mt-1 text-xs leading-snug text-brand-muted">{p.text}</p>
             </div>
+            </Reveal>
           ))}
         </div>
       </div>
@@ -238,10 +249,15 @@ export function GallerySection() {
           subtitle="Karahis, BBQ, rice and family platters."
         />
         <div className="mt-4 grid grid-cols-4 gap-2 sm:gap-3">
-          {GALLERY_IMAGES.map((g) => (
-            <figure
+          {GALLERY_IMAGES.map((g, idx) => (
+            <Reveal
               key={g.src}
-              className="card-3d overflow-hidden rounded-xl p-1"
+              variant="photo"
+              delay={(idx % 4) * 0.07}
+              className="min-w-0"
+            >
+            <figure
+              className="card-3d h-full overflow-hidden rounded-xl p-1"
             >
               <div className="relative aspect-square w-full overflow-hidden rounded-lg bg-brand-cream">
                 <Image
@@ -253,6 +269,7 @@ export function GallerySection() {
                 />
               </div>
             </figure>
+            </Reveal>
           ))}
         </div>
       </div>
@@ -278,22 +295,25 @@ export function LocationContactSection({
   return (
     <section id="location" className="bg-brand-red py-7 text-white sm:py-10">
       <div className="mx-auto grid max-w-site items-center gap-5 px-4 sm:px-6 lg:grid-cols-2 lg:gap-8">
-        <div className="overflow-hidden rounded-2xl bg-white shadow-md">
-          <div className="relative aspect-[16/9] w-full">
-            <Image
-              src="/images/restaurant/multan-road-building.jpg"
-              alt="Al Aziz Hotel red building on Multan Road Sahiwal"
-              fill
-              sizes="(max-width: 1024px) 100vw, 560px"
-              className="object-cover"
-            />
-          </div>
-          <div className="flex flex-wrap items-center justify-between gap-1 px-3 py-2 text-brand-ink">
-            <span className="text-[11px] font-bold uppercase tracking-wider text-brand-red">Al Aziz Hotel, Sahiwal</span>
-            <span className="text-[10px] font-semibold text-brand-muted">Family hospitality</span>
-          </div>
-        </div>
+        <Reveal variant="photo" className="min-w-0">
+          <div className="overflow-hidden rounded-2xl bg-white shadow-md">
+                    <div className="relative aspect-[16/9] w-full">
+                      <Image
+                        src="/images/restaurant/multan-road-building.jpg"
+                        alt="Al Aziz Hotel red building on Multan Road Sahiwal"
+                        fill
+                        sizes="(max-width: 1024px) 100vw, 560px"
+                        className="object-cover"
+                      />
+                    </div>
+                    <div className="flex flex-wrap items-center justify-between gap-1 px-3 py-2 text-brand-ink">
+                      <span className="text-[11px] font-bold uppercase tracking-wider text-brand-red">Al Aziz Hotel, Sahiwal</span>
+                      <span className="text-[10px] font-semibold text-brand-muted">Family hospitality</span>
+                    </div>
+                  </div>
+        </Reveal>
 
+        <Reveal variant="up" delay={0.12} className="min-w-0">
         <div>
           <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-brand-yellow">Location &amp; Contact</p>
           <h2 className="mt-1 font-serif text-2xl font-semibold leading-tight sm:text-3xl">
@@ -346,6 +366,7 @@ export function LocationContactSection({
             </a>
           </div>
         </div>
+        </Reveal>
       </div>
     </section>
   );

@@ -5,6 +5,7 @@ import { Search, X } from "lucide-react";
 import type { MenuCategory, MenuItem } from "@/types/menu";
 import { DishCard } from "./dish-card";
 import { DishDialog } from "./dish-dialog";
+import { Reveal } from "@/components/ui/scroll-reveal";
 import { cn } from "@/lib/utils";
 
 interface MenuExplorerProps {
@@ -138,8 +139,17 @@ export function MenuExplorer({ categories, items, initialCategory = "all", idPre
         </div>
       ) : (
         <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 sm:gap-3.5 lg:grid-cols-3 xl:grid-cols-4">
-          {filteredItems.map((item) => (
-            <DishCard key={item.id} item={item} onSelect={setActiveDish} />
+          {filteredItems.map((item, idx) => (
+            <Reveal
+              key={item.id}
+              className="h-full min-w-0"
+              variant="up"
+              y={18}
+              duration={0.45}
+              delay={(idx % 4) * 0.04}
+            >
+              <DishCard item={item} onSelect={setActiveDish} />
+            </Reveal>
           ))}
         </div>
       )}

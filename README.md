@@ -570,3 +570,8 @@ Test-specific environment prerequisites:
 ```
 
 All image attributions, exact menu item-to-image mapping, AI-generated studio photo list, reference-supplied photos/cutouts and honest provenance notes are documented in **[`public/images/CREDITS.md`](public/images/CREDITS.md)**.
+
+
+### Scroll animations
+
+Scroll-triggered entrance animations use a shared `Reveal` primitive (`src/components/ui/scroll-reveal.tsx`, built on `framer-motion` with `useReducedMotion`): section headings (`SectionHeading`, opt-out via `animate={false}`), Home category tiles and signature dish cards, online-ordering steps, Story collage & copy, Why-Us perks, About gallery photos, Location & review blocks, CTA blocks, and `/menu` dish cards (`menu-explorer.tsx`, outside the sticky filter bar). All use smooth ease-out `[0.22, 1, 0.36, 1]`, staggered `delay` per row/item, `viewport={{ once: true }}` so they play once and settle without transform, vertical-only motion so there is zero horizontal overflow, and instant static rendering when `prefers-reduced-motion` is enabled.

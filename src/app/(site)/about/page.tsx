@@ -3,6 +3,7 @@ import Link from "next/link";
 import { BRAND } from "@/lib/constants/brand";
 import { GallerySection, StorySection, WhyChooseUsSection } from "@/components/home/home-sections";
 import { SectionHeading } from "@/components/ui/section-heading";
+import { Reveal } from "@/components/ui/scroll-reveal";
 
 export const metadata: Metadata = {
   title: "Our Story — From Burewala to Sahiwal",
@@ -38,26 +39,28 @@ export default function AboutPage() {
       <GallerySection />
 
       <section className="bg-white py-7 text-center">
-        <div className="mx-auto max-w-2xl px-4">
-          <h2 className="font-serif text-2xl font-semibold text-brand-ink">Come hungry, leave family.</h2>
-          <p className="mt-2 text-sm text-brand-muted">
-            Visit our family dining hall on Multan Road or order karahi and BBQ straight to your home.
-          </p>
-          <div className="mt-4 flex flex-wrap justify-center gap-3">
-            <Link
-              href="/menu"
-              className="btn-3d-red inline-flex min-h-[44px] items-center rounded-full bg-brand-red px-7 text-sm font-bold text-white hover:bg-brand-red-dark"
-            >
-              View Full Menu &amp; Order
-            </Link>
-            <Link
-              href="/visit"
-              className="btn-3d-light inline-flex min-h-[44px] items-center rounded-full border-2 border-brand-red bg-white px-7 text-sm font-bold text-brand-red hover:border-brand-red"
-            >
-              Visit Us
-            </Link>
-          </div>
-        </div>
+        <Reveal variant="up">
+          <div className="mx-auto max-w-2xl px-4">
+                    <h2 className="font-serif text-2xl font-semibold text-brand-ink">Come hungry, leave family.</h2>
+                    <p className="mt-2 text-sm text-brand-muted">
+                      Visit our family dining hall on Multan Road or order karahi and BBQ straight to your home.
+                    </p>
+                    <div className="mt-4 flex flex-wrap justify-center gap-3">
+                      <Link
+                        href="/menu"
+                        className="btn-3d-red inline-flex min-h-[44px] items-center rounded-full bg-brand-red px-7 text-sm font-bold text-white hover:bg-brand-red-dark"
+                      >
+                        View Full Menu &amp; Order
+                      </Link>
+                      <Link
+                        href="/visit"
+                        className="btn-3d-light inline-flex min-h-[44px] items-center rounded-full border-2 border-brand-red bg-white px-7 text-sm font-bold text-brand-red hover:border-brand-red"
+                      >
+                        Visit Us
+                      </Link>
+                    </div>
+                  </div>
+        </Reveal>
       </section>
     </>
   );

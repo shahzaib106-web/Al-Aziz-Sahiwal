@@ -1,4 +1,6 @@
+import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
+import { Reveal } from "@/components/ui/scroll-reveal";
 
 interface SectionHeadingProps {
   eyebrow?: string;
@@ -10,6 +12,7 @@ interface SectionHeadingProps {
   compact?: boolean;
   as?: "h1" | "h2";
   className?: string;
+  animate?: boolean;
 }
 
 export function SectionHeading({
@@ -21,16 +24,11 @@ export function SectionHeading({
   dark = false,
   compact = false,
   as: Tag = "h2",
-  className
+  className,
+  animate = true
 }: SectionHeadingProps) {
-  return (
-    <div
-      className={cn(
-        compact ? "max-w-2xl" : "max-w-3xl",
-        align === "center" ? "mx-auto text-center" : "text-left",
-        className
-      )}
-    >
+  const content: ReactNode = (
+    <>
       {eyebrow || eyebrowUr ? (
         <div
           className={cn(
@@ -86,6 +84,22 @@ export function SectionHeading({
           {subtitle}
         </p>
       ) : null}
-    </div>
+    </>
+  );
+
+  const classes = cn(
+    compact ? "max-w-2xl" : "max-w-3xl",
+    align === "center" ? "mx-auto text-center" : "text-left",
+    className
+  );
+
+  if (!animate) {
+    return <div className={classes}>{content}</div>;
+  }
+
+  return (
+    <Reveal variant="soft" y={14} duration={0.55} className={classes}>
+      {content}
+    </Reveal>
   );
 }

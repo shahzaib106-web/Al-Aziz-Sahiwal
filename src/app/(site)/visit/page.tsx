@@ -3,6 +3,7 @@ import Link from "next/link";
 import { getPublicMenu } from "@/features/menu/data";
 import { LocationContactSection } from "@/components/home/home-sections";
 import { SectionHeading } from "@/components/ui/section-heading";
+import { Reveal } from "@/components/ui/scroll-reveal";
 import { ReviewsSection } from "@/components/home/reviews-section";
 
 export const dynamic = "force-dynamic";
@@ -44,13 +45,15 @@ export default async function VisitPage() {
       />
       <ReviewsSection whatsapp={settings.whatsappNumber} />
       <section className="bg-white py-6 text-center">
-        <p className="text-sm text-brand-muted">Rather order from home? All 68 real dishes are on our Menu page.</p>
-        <Link
-          href="/menu"
-          className="btn-3d-red mt-4 inline-flex min-h-[44px] items-center rounded-full bg-brand-red px-6 text-sm font-bold text-white hover:bg-brand-red-dark"
-        >
-          Open Full Menu &amp; Order Online
-        </Link>
+        <Reveal variant="up" className="mx-auto max-w-site px-4 sm:px-6">
+          <p className="text-sm text-brand-muted">Rather order from home? All 68 real dishes are on our Menu page.</p>
+          <Link
+            href="/menu"
+            className="btn-3d-red mt-4 inline-flex min-h-[44px] items-center rounded-full bg-brand-red px-6 text-sm font-bold text-white hover:bg-brand-red-dark"
+          >
+            Open Full Menu &amp; Order Online
+          </Link>
+        </Reveal>
       </section>
     </>
   );

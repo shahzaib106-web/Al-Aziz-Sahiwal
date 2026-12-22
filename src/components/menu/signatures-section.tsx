@@ -7,6 +7,7 @@ import type { MenuCategory, MenuItem } from "@/types/menu";
 import { DishCard } from "./dish-card";
 import { DishDialog } from "./dish-dialog";
 import { SectionHeading } from "@/components/ui/section-heading";
+import { Reveal } from "@/components/ui/scroll-reveal";
 
 export function SignaturesSection({
   items,
@@ -36,8 +37,10 @@ export function SignaturesSection({
         />
 
         <div className="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
-          {enriched.slice(0, 6).map((item) => (
-            <DishCard key={item.id} item={item} onSelect={setActiveDish} />
+          {enriched.slice(0, 6).map((item, idx) => (
+            <Reveal key={item.id} className="h-full min-w-0" variant="up" delay={(idx % 3) * 0.08}>
+              <DishCard item={item} onSelect={setActiveDish} />
+            </Reveal>
           ))}
         </div>
 
