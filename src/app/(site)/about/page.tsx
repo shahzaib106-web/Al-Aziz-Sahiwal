@@ -22,6 +22,7 @@ export default function AboutPage() {
       <section className="bg-brand-red-deep py-7 text-white sm:py-9">
         <div className="mx-auto max-w-site px-4 sm:px-6">
           <SectionHeading
+            as="h1"
             compact
             dark
             eyebrow="About Us"
@@ -45,13 +46,13 @@ export default function AboutPage() {
           <div className="mt-4 flex flex-wrap justify-center gap-3">
             <Link
               href="/menu"
-              className="inline-flex min-h-[44px] items-center rounded-full bg-brand-red px-7 text-sm font-bold text-white"
+              className="btn-3d-red inline-flex min-h-[44px] items-center rounded-full bg-brand-red px-7 text-sm font-bold text-white hover:bg-brand-red-dark"
             >
               View Full Menu &amp; Order
             </Link>
             <Link
               href="/visit"
-              className="inline-flex min-h-[44px] items-center rounded-full border-2 border-brand-red px-7 text-sm font-bold text-brand-red"
+              className="btn-3d-light inline-flex min-h-[44px] items-center rounded-full border-2 border-brand-red bg-white px-7 text-sm font-bold text-brand-red hover:border-brand-red"
             >
               Visit Us
             </Link>

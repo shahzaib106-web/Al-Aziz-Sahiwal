@@ -11,19 +11,19 @@ export function OnlineOrderingSection({ compact = false }: { compact?: boolean }
       icon: UtensilsCrossed,
       title: "1. Pick your dishes",
       text: "Choose Half, Full or Single portions directly from our real kitchen menu — never guesswork.",
-      compactText: "Pick real portions from our kitchen menu."
+      compactText: "Choose real Half, Full or Single portions."
     },
     {
       icon: ShoppingBag,
       title: "2. Save your order",
       text: "Add instructions and checkout details. Your order is saved first with a unique AZ reference number.",
-      compactText: "Save details — get your AZ order number."
+      compactText: "Get an AZ reference number saved to your order."
     },
     {
       icon: Bike,
       title: "3. Confirm on WhatsApp",
       text: "Your order opens ready-formatted in WhatsApp. Our team replies on WhatsApp to confirm your order.",
-      compactText: "Confirm your order with us on WhatsApp."
+      compactText: "We confirm your order and delivery fee on WhatsApp."
     }
   ];
 
@@ -44,7 +44,7 @@ export function OnlineOrderingSection({ compact = false }: { compact?: boolean }
                 key={step.title}
                 className="tile-3d-cream flex items-center gap-3 rounded-xl p-3"
               >
-                <div className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-brand-red text-white">
+                <div className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-red text-white shadow-[0_3px_0_0_#7c070d]">
                   <step.icon className="h-5 w-5" aria-hidden="true" />
                 </div>
                 <div className="min-w-0">
@@ -148,7 +148,7 @@ export function StorySection() {
             title="From Burewala to Sahiwal."
             subtitle="We are the famous desi murgh people — a family kitchen that built its name on honest, fragrant karahis."
           />
-          <p dir="rtl" lang="ur" className="mt-3 font-urdu text-base text-brand-red-deep sm:text-lg">
+          <p dir="rtl" lang="ur" className="mt-2 text-left font-urdu text-base text-brand-red-deep sm:text-lg">
             بوریوالہ اور چیچہ وطنی کی کامیابی کے بعد پہلی بار آپ کے شہر ساہیوال میں
           </p>
           <p className="mt-2 text-xs leading-relaxed text-brand-muted sm:text-sm">
@@ -157,7 +157,7 @@ export function StorySection() {
 
           <ol className="mt-4 space-y-2" aria-label="Our journey">
             {BRAND.cities.map((city, idx) => (
-              <li key={city.name} className="flex items-center gap-3 rounded-xl border border-brand-line bg-white p-2.5">
+              <li key={city.name} className="card-3d flex items-center gap-3 rounded-xl p-2.5">
                 <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-brand-red font-serif text-sm font-bold text-white">
                   {idx + 1}
                 </span>
@@ -171,7 +171,7 @@ export function StorySection() {
 
           <Link
             href="/menu"
-            className="mt-4 inline-flex min-h-[42px] items-center rounded-full bg-brand-red px-5 text-xs font-bold text-white transition hover:bg-brand-red-dark sm:text-sm"
+            className="btn-3d-red mt-4 inline-flex min-h-[42px] items-center rounded-full bg-brand-red px-5 text-xs font-bold text-white hover:bg-brand-red-dark sm:text-sm"
           >
             Browse Our Menu
           </Link>
@@ -195,6 +195,7 @@ export function WhyChooseUsSection() {
         <SectionHeading
           compact
           eyebrow="Why Choose Us"
+          eyebrowUr="ہمیں کیوں چنیں"
           title="Why Families Choose Al Aziz"
           subtitle="Honest ingredients and portions on Multan Road."
         />
@@ -216,13 +217,13 @@ export function WhyChooseUsSection() {
 
 const GALLERY_IMAGES = [
   { src: "/images/dishes/desi-karahi.webp", alt: "Al Aziz special desi murgh karahi" },
-  { src: "/images/dishes/mutton-karahi.webp", alt: "Mutton karahi garnished with fresh ginger and green chilli" },
-  { src: "/images/restaurant/family-spread.webp", alt: "Family dining spread with karahis and naan" },
-  { src: "/images/dishes/seekh-kabab.webp", alt: "Grilled chicken seekh kababs" },
-  { src: "/images/dishes/biryani-photo.webp", alt: "Chicken biryani in a clay handi" },
+  { src: "/images/dishes/mutton-rosh.webp", alt: "Roasted mutton Rosh platter garnished with lemon and onions" },
+  { src: "/images/restaurant/family-spread.webp", alt: "Family dining spread with karahis, BBQ skewers and naan" },
+  { src: "/images/dishes/boti-platter.webp", alt: "Charcoal grilled boti skewers platter served with salad and raita" },
+  { src: "/images/dishes/biryani-photo.webp", alt: "Chicken biryani served in a clay handi" },
   { src: "/images/dishes/malai-boti.webp", alt: "Creamy malai boti skewers with raita" },
-  { src: "/images/dishes/pakora.webp", alt: "Crispy golden chicken pakoras" },
-  { src: "/images/dishes/kheer.webp", alt: "Kheer dessert served in a bowl" }
+  { src: "/images/dishes/naan-photo.webp", alt: "Fresh butter-brushed tandoor naan bread" },
+  { src: "/images/dishes/kheer.webp", alt: "Traditional kheer rice pudding garnished with pistachios" }
 ];
 
 export function GallerySection() {
@@ -240,15 +241,17 @@ export function GallerySection() {
           {GALLERY_IMAGES.map((g) => (
             <figure
               key={g.src}
-              className="relative aspect-square overflow-hidden rounded-xl border border-brand-line bg-white"
+              className="card-3d overflow-hidden rounded-xl p-1"
             >
-              <Image
-                src={g.src}
-                alt={g.alt}
-                fill
-                sizes="(max-width: 640px) 25vw, 22vw"
-                className="object-cover transition duration-300 hover:scale-105"
-              />
+              <div className="relative aspect-square w-full overflow-hidden rounded-lg bg-brand-cream">
+                <Image
+                  src={g.src}
+                  alt={g.alt}
+                  fill
+                  sizes="(max-width: 640px) 25vw, 22vw"
+                  className="object-cover transition duration-300 hover:scale-105"
+                />
+              </div>
             </figure>
           ))}
         </div>
@@ -300,18 +303,18 @@ export function LocationContactSection({
           <ul className="mt-4 space-y-2.5 text-xs sm:text-sm">
             <li className="flex items-start gap-2.5">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand-yellow" />
-              <div>
+              <div className="min-w-0">
                 <p className="font-semibold">{address || BRAND.address}</p>
-                <p dir="rtl" lang="ur" className="font-urdu text-sm leading-snug text-white/90">
+                <p dir="rtl" lang="ur" className="text-left font-urdu text-sm text-white/90">
                   {BRAND.addressUr}
                 </p>
               </div>
             </li>
-            <li className="flex items-center gap-2.5">
-              <Phone className="h-4 w-4 shrink-0 text-brand-yellow" />
-              <div className="flex flex-wrap gap-3 font-bold">
-                <a href={telHref(p1)} className="hover:text-brand-yellow">{BRAND.phoneDisplay}</a>
-                <a href={telHref(p2)} className="hover:text-brand-yellow">{BRAND.phoneSecondaryDisplay}</a>
+            <li className="flex flex-wrap items-center gap-2.5">
+              <Phone className="h-4 w-4 shrink-0 text-brand-yellow" aria-hidden="true" />
+              <div className="flex flex-wrap gap-2 text-xs font-bold sm:text-sm">
+                <a href={telHref(p1)} className="inline-flex min-h-[36px] items-center rounded-full bg-white/10 px-3 text-white transition hover:bg-white hover:text-brand-red">{BRAND.phoneDisplay}</a>
+                <a href={telHref(p2)} className="inline-flex min-h-[36px] items-center rounded-full bg-white/10 px-3 text-white transition hover:bg-white hover:text-brand-red">{BRAND.phoneSecondaryDisplay}</a>
               </div>
             </li>
             <li className="flex items-center gap-2.5">
@@ -337,13 +340,21 @@ export function LocationContactSection({
               href={`https://wa.me/${whatsapp || BRAND.whatsappNumber}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-[40px] items-center rounded-full border border-white/60 px-4 text-xs font-bold text-white transition hover:bg-white/10"
+              className="btn-3d-light inline-flex min-h-[40px] items-center gap-1.5 rounded-full bg-white px-4 text-xs font-extrabold text-[#128c46] hover:bg-brand-cream"
             >
-              WhatsApp Us
+              <MessageCircleGreen className="h-3.5 w-3.5" /> WhatsApp Us
             </a>
           </div>
         </div>
       </div>
     </section>
+  );
+}
+
+function MessageCircleGreen({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.12c-.25.7-1.45 1.33-2.02 1.42-.52.08-1.17.11-1.89-.12-.44-.14-1-.32-1.72-.63-3.03-1.31-5-4.36-5.16-4.56-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.6-.38.8-.38.2 0 .4 0 .58.01.18.01.43-.07.68.52.25.6.85 2.07.92 2.22.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.31-.13.61.18.3.79 1.3 1.69 2.11 1.16 1.03 2.14 1.35 2.44 1.5.3.15.48.13.65-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z" />
+    </svg>
   );
 }

@@ -193,12 +193,80 @@ export function CheckoutForm({ settings }: CheckoutFormProps) {
   }
 
   return (
-    <div className="grid gap-8 lg:grid-cols-[1.2fr_1fr]">
+    <div className="grid gap-5 sm:gap-6 lg:grid-cols-[1.2fr_1fr] lg:gap-8">
+      <aside
+        aria-label="Order summary"
+        className="card-3d h-fit rounded-panel p-4 sm:p-6 lg:order-2 lg:sticky lg:top-28 lg:p-6"
+      >
+        <div className="flex items-center justify-between gap-2"><h2 className="font-serif text-lg font-semibold text-brand-ink sm:text-2xl">Order Summary</h2><span className="rounded-full bg-brand-cream px-2.5 py-0.5 text-xs font-bold text-brand-red">{(() => { const n = hydrated ? items.reduce((s, i) => s + i.quantity, 0) : 0; return `${n} ${n === 1 ? "item" : "items"}`; })()}</span></div>
+        {hydrated && items.length > 0 ? (
+          <>
+            <ul className="mt-2.5 divide-y divide-brand-line/70">
+              {items.map((i) => (
+                <li key={i.key} className="flex items-center gap-2.5 py-2 sm:py-2.5">
+                  <div className="relative h-11 w-11 shrink-0 overflow-hidden rounded-lg bg-brand-cream sm:h-14 sm:w-14">
+                    <Image src={i.imageUrl} alt={i.nameEn} fill sizes="56px" className="object-cover" />
+                  </div>
+                  <div className="min-w-0 flex-1">
+                    <p className="text-sm font-semibold text-brand-ink">
+                      {i.nameEn} <span className="text-brand-muted">({portionLabel(i.portion)})</span>
+                    </p>
+                    <p className="text-xs text-brand-muted">
+                      {i.quantity} × {formatPkr(i.unitPricePkr)}
+                    </p>
+                    {i.instructions ? (
+                      <p className="mt-0.5 text-xs italic text-brand-muted">“{i.instructions}”</p>
+                    ) : null}
+                  </div>
+                  <p className="text-sm font-bold text-brand-ink">{formatPkr(i.unitPricePkr * i.quantity)}</p>
+                </li>
+              ))}
+            </ul>
+            <dl className="mt-4 space-y-2 border-t border-brand-line pt-4 text-sm">
+              <div className="flex justify-between">
+                <dt className="font-medium text-brand-muted">Subtotal</dt>
+                <dd data-testid="checkout-subtotal" className="font-bold text-brand-ink">
+                  {formatPkr(totals.subtotalPkr)}
+                </dd>
+              </div>
+              <div className="flex justify-between gap-4">
+                <dt className="font-medium text-brand-muted">Delivery Charges</dt>
+                <dd className="font-semibold text-brand-ink">
+                  {orderType === "delivery"
+                    ? settings.deliveryFeePkr === null
+                      ? "Confirmed on WhatsApp"
+                      : formatPkr(settings.deliveryFeePkr)
+                    : formatPkr(0)}
+                </dd>
+              </div>
+              <div className="flex justify-between border-t border-brand-line pt-3 text-lg font-extrabold text-brand-red">
+                <dt>Total Amount</dt>
+                <dd data-testid="checkout-total">{formatPkr(totals.totalPkr)}</dd>
+              </div>
+            </dl>
+            {orderType === "delivery" && settings.deliveryFeePkr === null ? (
+              <p className="mt-2 text-xs text-brand-muted">
+                Delivery charges are confirmed on WhatsApp by our team.
+              </p>
+            ) : null}
+          </>
+        ) : (
+          <div className="mt-5 text-center">
+            <p className="text-sm text-brand-muted">Your cart is empty.</p>
+            <Link
+              href="/menu"
+              className="mt-4 inline-flex min-h-[44px] items-center rounded-full bg-brand-red px-5 text-sm font-bold text-white"
+            >
+              Add Dishes from Menu
+            </Link>
+          </div>
+        )}
+      </aside>
       <form
         noValidate
         onSubmit={handleSubmit(onSubmit)}
         data-testid="checkout-form"
-        className="rounded-panel border border-brand-line bg-white p-5 shadow-card sm:p-8"
+        className="card-3d rounded-panel p-4 sm:p-8 lg:order-1"
       >
         <h2 className="font-serif text-2xl font-semibold text-brand-ink sm:text-3xl">Your Details</h2>
 
@@ -226,10 +294,11 @@ export function CheckoutForm({ settings }: CheckoutFormProps) {
               <label
                 key={opt.value}
                 className={cn(
-                  "flex min-h-[52px] cursor-pointer items-center justify-center rounded-xl border-2 px-2 text-center text-sm font-bold transition",
+                  "flex min-h-[50px] cursor-pointer items-center justify-center rounded-xl border-2 px-1 text-center font-bold transition",
                   orderType === opt.value
-                    ? "border-brand-red bg-brand-red text-white"
+                    ? "border-brand-red bg-brand-red text-white shadow-[0_3px_0_0_#7c070d]"
                     : "border-brand-line bg-brand-cream text-brand-ink hover:border-brand-red",
+                  "text-[11px] min-[380px]:text-xs sm:text-sm has-[:focus-visible]:outline has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-brand-red",
                   opt.disabled && "cursor-not-allowed opacity-50"
                 )}
               >
@@ -368,7 +437,7 @@ export function CheckoutForm({ settings }: CheckoutFormProps) {
           type="submit"
           disabled={isSubmitting}
           data-testid="place-order-button"
-          className="mt-7 flex min-h-[56px] w-full items-center justify-center gap-2 rounded-full bg-brand-red text-lg font-extrabold text-white shadow transition hover:bg-brand-red-dark disabled:opacity-60"
+          className="btn-3d-red mt-6 flex min-h-[54px] w-full items-center justify-center gap-2 rounded-full bg-brand-red text-base font-extrabold text-white hover:bg-brand-red-dark disabled:opacity-60 disabled:shadow-none sm:text-lg"
         >
           <ShoppingBag className="h-5 w-5" />
           {isSubmitting ? "Saving your order..." : "Place Order"}
@@ -377,75 +446,6 @@ export function CheckoutForm({ settings }: CheckoutFormProps) {
           Your order is saved first. You will then send it on WhatsApp to confirm with the restaurant.
         </p>
       </form>
-
-      <aside
-        aria-label="Order summary"
-        className="h-fit rounded-panel border border-brand-line bg-white p-5 shadow-card sm:p-7 lg:sticky lg:top-28"
-      >
-        <h2 className="font-serif text-2xl font-semibold text-brand-ink">Order Summary</h2>
-        {hydrated && items.length > 0 ? (
-          <>
-            <ul className="mt-5 divide-y divide-brand-line">
-              {items.map((i) => (
-                <li key={i.key} className="flex gap-3 py-3">
-                  <div className="relative h-14 w-14 shrink-0 overflow-hidden rounded-lg bg-brand-cream">
-                    <Image src={i.imageUrl} alt={i.nameEn} fill sizes="56px" className="object-cover" />
-                  </div>
-                  <div className="min-w-0 flex-1">
-                    <p className="text-sm font-semibold text-brand-ink">
-                      {i.nameEn} <span className="text-brand-muted">({portionLabel(i.portion)})</span>
-                    </p>
-                    <p className="text-xs text-brand-muted">
-                      {i.quantity} × {formatPkr(i.unitPricePkr)}
-                    </p>
-                    {i.instructions ? (
-                      <p className="mt-0.5 text-xs italic text-brand-muted">“{i.instructions}”</p>
-                    ) : null}
-                  </div>
-                  <p className="text-sm font-bold text-brand-ink">{formatPkr(i.unitPricePkr * i.quantity)}</p>
-                </li>
-              ))}
-            </ul>
-            <dl className="mt-4 space-y-2 border-t border-brand-line pt-4 text-sm">
-              <div className="flex justify-between">
-                <dt className="font-medium text-brand-muted">Subtotal</dt>
-                <dd data-testid="checkout-subtotal" className="font-bold text-brand-ink">
-                  {formatPkr(totals.subtotalPkr)}
-                </dd>
-              </div>
-              <div className="flex justify-between gap-4">
-                <dt className="font-medium text-brand-muted">Delivery Charges</dt>
-                <dd className="font-semibold text-brand-ink">
-                  {orderType === "delivery"
-                    ? settings.deliveryFeePkr === null
-                      ? "Confirmed on WhatsApp"
-                      : formatPkr(settings.deliveryFeePkr)
-                    : formatPkr(0)}
-                </dd>
-              </div>
-              <div className="flex justify-between border-t border-brand-line pt-3 text-lg font-extrabold text-brand-red">
-                <dt>Total Amount</dt>
-                <dd data-testid="checkout-total">{formatPkr(totals.totalPkr)}</dd>
-              </div>
-            </dl>
-            {orderType === "delivery" && settings.deliveryFeePkr === null ? (
-              <p className="mt-2 text-xs text-brand-muted">
-                Delivery charges are confirmed on WhatsApp by our team.
-              </p>
-            ) : null}
-          </>
-        ) : (
-          <div className="mt-5 text-center">
-            <p className="text-sm text-brand-muted">Your cart is empty.</p>
-            <Link
-              href="/menu"
-              className="mt-4 inline-flex min-h-[44px] items-center rounded-full bg-brand-red px-5 text-sm font-bold text-white"
-            >
-              Add Dishes from Menu
-            </Link>
-          </div>
-        )}
-      </aside>
     </div>
   );
 }

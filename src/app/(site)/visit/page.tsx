@@ -26,6 +26,7 @@ export default async function VisitPage() {
       <section className="bg-brand-cream pb-0 pt-6 sm:pt-8">
         <div className="mx-auto max-w-site px-4 sm:px-6">
           <SectionHeading
+            as="h1"
             compact
             eyebrow="Visit Us"
             eyebrowUr="ہمارا پتہ اور رابطہ"
@@ -46,7 +47,7 @@ export default async function VisitPage() {
         <p className="text-sm text-brand-muted">Rather order from home? All 68 real dishes are on our Menu page.</p>
         <Link
           href="/menu"
-          className="mt-4 inline-flex min-h-[46px] items-center rounded-full bg-brand-red px-6 text-sm font-bold text-white transition hover:bg-brand-red-dark"
+          className="btn-3d-red mt-4 inline-flex min-h-[44px] items-center rounded-full bg-brand-red px-6 text-sm font-bold text-white hover:bg-brand-red-dark"
         >
           Open Full Menu &amp; Order Online
         </Link>

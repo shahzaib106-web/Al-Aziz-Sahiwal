@@ -52,7 +52,7 @@ export function MenuExplorer({ categories, items, initialCategory = "all", idPre
             data-testid="menu-search-input"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search dishes — karahi, mutton, چکن, بریانی..."
+            placeholder="Search karahi, BBQ, biryani..."
             className="min-h-[44px] w-full rounded-full border-2 border-brand-line bg-white py-3 pl-12 pr-12 text-base text-brand-ink shadow-sm placeholder:text-brand-muted/80 focus:border-brand-red focus:outline-none"
           />
           {query ? (
@@ -71,7 +71,7 @@ export function MenuExplorer({ categories, items, initialCategory = "all", idPre
       <div
         role="group"
         aria-label="Filter menu by category"
-        className="no-scrollbar -mx-4 mb-4 flex gap-2.5 overflow-x-auto px-4 pb-2 sm:mx-0 sm:flex-wrap sm:justify-center sm:px-0"
+        className="no-scrollbar sticky top-[73px] z-20 -mx-4 mb-4 flex gap-2 overflow-x-auto border-b border-brand-line/70 bg-brand-cream/95 px-4 py-2.5 backdrop-blur-md sm:static sm:mx-0 sm:flex-wrap sm:justify-center sm:gap-2.5 sm:border-b-0 sm:bg-transparent sm:px-0 sm:py-0 sm:backdrop-blur-none"
       >
         <button
           type="button"
@@ -81,8 +81,8 @@ export function MenuExplorer({ categories, items, initialCategory = "all", idPre
           className={cn(
             "min-h-[44px] shrink-0 rounded-full border-2 px-5 text-sm font-bold transition",
             selectedCategory === "all"
-              ? "border-brand-red bg-brand-red text-white shadow"
-              : "border-brand-line bg-white text-brand-ink hover:border-brand-red"
+              ? "btn-3d-red border-brand-red bg-brand-red text-white"
+              : "border-brand-line bg-white text-brand-ink shadow-[0_2px_0_0_#eadbc7] hover:border-brand-red"
           )}
         >
           All Dishes ({items.length})
@@ -100,8 +100,8 @@ export function MenuExplorer({ categories, items, initialCategory = "all", idPre
               className={cn(
                 "min-h-[44px] shrink-0 rounded-full border-2 px-4 text-sm font-bold transition",
                 active
-                  ? "border-brand-red bg-brand-red text-white shadow"
-                  : "border-brand-line bg-white text-brand-ink hover:border-brand-red"
+                  ? "btn-3d-red border-brand-red bg-brand-red text-white"
+                  : "border-brand-line bg-white text-brand-ink shadow-[0_2px_0_0_#eadbc7] hover:border-brand-red"
               )}
             >
               {cat.nameEn} ({count})
@@ -131,7 +131,7 @@ export function MenuExplorer({ categories, items, initialCategory = "all", idPre
               setQuery("");
               setSelectedCategory("all");
             }}
-            className="mt-5 inline-flex min-h-[44px] items-center rounded-full bg-brand-red px-5 text-sm font-bold text-white"
+            className="btn-3d-red mt-5 inline-flex min-h-[44px] items-center rounded-full bg-brand-red px-5 text-sm font-bold text-white hover:bg-brand-red-dark"
           >
             Reset Filters
           </button>

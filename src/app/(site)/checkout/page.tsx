@@ -16,13 +16,16 @@ export const metadata: Metadata = {
 export default async function CheckoutPage() {
   const { settings } = await getPublicMenu();
   return (
-    <section className="bg-brand-cream py-12 sm:py-16">
+    <section className="bg-brand-cream py-6 sm:py-8">
       <div className="mx-auto max-w-site px-4 sm:px-6">
         <SectionHeading
+          as="h1"
+          compact
           eyebrow="Checkout"
+          eyebrowUr="اپنا آرڈر مکمل کریں"
           title="Complete Your Order"
-          subtitle="Fill in your details below. We save your order first and then open WhatsApp so you can confirm directly with our restaurant."
-          className="mb-10"
+          subtitle="We save your order first with an AZ reference, then open WhatsApp so you can confirm directly with our team."
+          className="mb-5 sm:mb-6"
         />
         <CheckoutForm settings={settings} />
       </div>

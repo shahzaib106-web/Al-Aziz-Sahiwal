@@ -4,6 +4,20 @@ import { ArrowRight } from "lucide-react";
 import type { MenuCategory, MenuItem } from "@/types/menu";
 import { SectionHeading } from "@/components/ui/section-heading";
 
+// Hand-picked representative photos of real items inside each category so all 9 cards look distinct
+// (previously Chicken Items shared the exact desi-karahi image and several tiles looked identical).
+const CATEGORY_THUMBS: Record<string, string> = {
+  desi: "/images/dishes/desi-karahi.webp",
+  mutton: "/images/dishes/mutton-rosh.webp",
+  chicken: "/images/dishes/chicken-jalfrezi.webp",
+  beef: "/images/dishes/beef-karahi.webp",
+  bbq: "/images/dishes/boti-platter.webp",
+  special: "/images/dishes/crispy-chicken-pieces.webp",
+  rice: "/images/dishes/biryani-photo.webp",
+  tandoor: "/images/dishes/naan-photo.webp",
+  drinks: "/images/dishes/fresh-lime.webp"
+};
+
 export function CategoryGridSection({
   categories,
   items
@@ -42,15 +56,15 @@ export function CategoryGridSection({
         <div className="mt-4 grid grid-cols-3 gap-2 sm:gap-3">
           {activeCategories.map((cat) => {
             const catItems = items.filter((i) => i.categorySlug === cat.slug);
-            const thumb = catItems[0]?.imageUrl || "/images/dishes/desi-karahi.webp";
+            const thumb = CATEGORY_THUMBS[cat.slug] || catItems[0]?.imageUrl || "/images/dishes/desi-karahi.webp";
             return (
               <Link
                 key={cat.id}
                 href={`/menu?category=${cat.slug}`}
                 data-testid={`home-category-${cat.slug}`}
-                className="tile-3d-cream group flex min-w-0 flex-col items-center justify-center gap-1.5 rounded-xl p-2 text-center hover:border-brand-red sm:flex-row sm:justify-start sm:gap-3 sm:p-2.5 sm:text-left"
+                className="tile-3d-cream group flex min-w-0 flex-col items-center justify-center gap-1.5 rounded-xl p-2.5 text-center hover:border-brand-red sm:flex-row sm:justify-start sm:gap-3 sm:text-left"
               >
-                <div className="relative h-11 w-11 shrink-0 overflow-hidden rounded-full bg-white ring-1 ring-brand-line sm:h-14 sm:w-14 sm:rounded-lg">
+                <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-xl bg-white ring-1 ring-brand-line sm:h-14 sm:w-14">
                   <Image
                     src={thumb}
                     alt={cat.nameEn}
@@ -59,14 +73,14 @@ export function CategoryGridSection({
                     className="object-cover transition duration-300 group-hover:scale-105"
                   />
                 </div>
-                <div className="min-w-0 w-full">
-                  <h3 className="font-serif text-[11px] font-semibold leading-tight text-brand-ink group-hover:text-brand-red sm:text-sm sm:leading-snug">
+                <div className="w-full min-w-0">
+                  <h3 className="font-sans text-xs font-bold leading-tight text-brand-ink group-hover:text-brand-red sm:text-sm">
                     {cat.nameEn}
                   </h3>
-                  <p dir="rtl" lang="ur" className="mt-0.5 hidden font-urdu text-xs leading-snug text-brand-red-deep sm:block">
+                  <p dir="rtl" lang="ur" className="mt-0.5 hidden text-left font-urdu text-xs text-brand-red-deep sm:block">
                     {cat.nameUr}
                   </p>
-                  <p className="mt-0.5 hidden text-[10px] font-semibold text-brand-muted sm:block">
+                  <p className="mt-0.5 text-[10px] font-semibold text-brand-muted">
                     {catItems.length} dishes
                   </p>
                 </div>

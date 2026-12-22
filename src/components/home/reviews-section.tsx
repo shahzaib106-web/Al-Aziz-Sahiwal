@@ -47,7 +47,7 @@ export function ReviewsSection({ whatsapp }: { whatsapp?: string }) {
         />
 
         <div className="mt-4 grid grid-cols-1 items-start gap-4 sm:gap-5 lg:grid-cols-2">
-          <div className="rounded-2xl border border-brand-line bg-white p-4 shadow-sm sm:p-5">
+          <div className="card-3d rounded-2xl p-4 sm:p-5">
             <fieldset>
               <legend className="text-xs font-bold text-brand-ink sm:text-sm">How would you rate your visit?</legend>
               <div className="mt-1.5 flex items-center gap-1" role="group" aria-label="Select star rating">
@@ -61,11 +61,11 @@ export function ReviewsSection({ whatsapp }: { whatsapp?: string }) {
                       aria-label={`Rate ${n} out of 5 stars`}
                       aria-pressed={rating === n}
                       onClick={() => setRating(n)}
-                      className="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-brand-cream/80 transition hover:bg-brand-yellow/25"
+                      className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-brand-cream transition hover:bg-brand-yellow/25"
                     >
                       <Star
                         className={`h-5 w-5 transition ${
-                          active ? "fill-[#f5c400] text-brand-red" : "fill-transparent text-brand-red/30"
+                          active ? "fill-[#f5c400] text-[#a87400]" : "fill-[#fff1c2] text-[#d8a112]"
                         }`}
                         aria-hidden="true"
                       />
@@ -136,7 +136,7 @@ export function ReviewsSection({ whatsapp }: { whatsapp?: string }) {
                 data-testid="review-google-link"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 font-bold text-brand-red hover:underline"
+                className="inline-flex min-h-[32px] items-center gap-1 rounded-full bg-brand-cream px-2.5 font-bold text-brand-red transition hover:bg-brand-red hover:text-white"
               >
                 <MapPin className="h-3 w-3" aria-hidden="true" />
                 Google Maps
@@ -156,7 +156,7 @@ export function ReviewsSection({ whatsapp }: { whatsapp?: string }) {
             </div>
 
             <div className="grid grid-cols-2 gap-3">
-              <div className="rounded-2xl border border-brand-line bg-white p-3 sm:p-4">
+              <div className="card-3d rounded-2xl p-3 sm:p-4">
                 <span className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-brand-red/10 text-brand-red">
                   <MessageSquare className="h-4 w-4" aria-hidden="true" />
                 </span>
@@ -166,7 +166,7 @@ export function ReviewsSection({ whatsapp }: { whatsapp?: string }) {
                 </p>
               </div>
 
-              <div className="rounded-2xl bg-brand-red p-3 text-white sm:p-4">
+              <div className="rounded-2xl bg-brand-red p-3 text-white shadow-[0_4px_0_0_#7c070d] sm:p-4">
                 <span className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-white/15 text-brand-yellow">
                   <HeartHandshake className="h-4 w-4" aria-hidden="true" />
                 </span>

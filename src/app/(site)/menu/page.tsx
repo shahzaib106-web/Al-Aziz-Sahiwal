@@ -30,6 +30,7 @@ export default async function MenuPage({ searchParams }: MenuPageProps) {
     <section className="bg-brand-cream py-6 sm:py-8">
       <div className="mx-auto max-w-site px-4 sm:px-6">
         <SectionHeading
+          as="h1"
           compact
           eyebrow="Menu"
           eyebrowUr="العزیز ریسٹورنٹ ساہیوال"

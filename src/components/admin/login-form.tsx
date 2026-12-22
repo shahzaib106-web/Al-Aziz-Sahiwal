@@ -139,11 +139,13 @@ export function LoginForm() {
         </form>
 
         <p className="mt-6 text-center text-xs text-brand-muted">
-          Protected by Supabase Auth &amp; database role checks.{" "}
-          <Link href="/" className="font-bold text-brand-red hover:underline">
-            Back to restaurant website
-          </Link>
+          Protected staff area for Al Aziz team members only.
         </p>
+        <div className="mt-2 text-center">
+          <Link href="/" className="inline-flex min-h-[36px] items-center font-bold text-brand-red hover:underline">
+            ← Back to restaurant website
+          </Link>
+        </div>
       </div>
     </div>
   );

@@ -8,6 +8,7 @@ interface SectionHeadingProps {
   align?: "left" | "center";
   dark?: boolean;
   compact?: boolean;
+  as?: "h1" | "h2";
   className?: string;
 }
 
@@ -19,6 +20,7 @@ export function SectionHeading({
   align = "center",
   dark = false,
   compact = false,
+  as: Tag = "h2",
   className
 }: SectionHeadingProps) {
   return (
@@ -65,7 +67,7 @@ export function SectionHeading({
           ) : null}
         </div>
       ) : null}
-      <h2
+      <Tag
         className={cn(
           "font-serif font-semibold tracking-tight",
           compact ? "text-xl leading-[1.18] sm:text-3xl" : "text-3xl leading-[1.12] sm:text-4xl lg:text-5xl",
@@ -73,7 +75,7 @@ export function SectionHeading({
         )}
       >
         {title}
-      </h2>
+      </Tag>
       {subtitle ? (
         <p
           className={cn(

@@ -134,18 +134,38 @@ test.describe("Al Aziz Restaurant — S09–S24 Browser E2E Scenarios", () => {
     await expect(page.locator("#our-story")).toHaveCount(0);
     await expect(page.locator("#gallery")).toHaveCount(0);
 
-    // Pictorial section on Home: compact 6-photo 3D strip (distinct from About's #gallery).
+    // Pictorial section on Home: buttonless auto-sliding marquee of people, restaurant & kitchen photos (no menu dishes, distinct from About's #gallery).
     const pictorial = page.locator("#pictorial-gallery");
     await expect(pictorial).toBeVisible();
     await expect(pictorial).toHaveAttribute("data-testid", "pictorial-section");
-    await expect(page.getByTestId("pictorial-photo")).toHaveCount(6);
+    await expect(pictorial.locator("button")).toHaveCount(0);
+    await expect(pictorial.locator('a[href]')).toHaveCount(0);
+    await expect(pictorial.getByTestId("pictorial-card")).toHaveCount(12);
+    const pictorialImgs = pictorial.getByTestId("pictorial-photo");
+    await expect(pictorialImgs).toHaveCount(12);
     await expect
       .poll(async () =>
-        page.getByTestId("pictorial-photo").evaluateAll((imgs) =>
-          imgs.every((el) => (el as HTMLImageElement).complete && (el as HTMLImageElement).naturalWidth > 0)
+        pictorialImgs.evaluateAll((imgs) =>
+          imgs.every((el) => {
+            const img = el as HTMLImageElement;
+            const src = decodeURIComponent(img.getAttribute("src") || "") + decodeURIComponent(img.currentSrc || "");
+            return (
+              img.complete &&
+              img.naturalWidth > 0 &&
+              src.includes("/images/pictorial/") &&
+              !src.includes("/images/dishes/")
+            );
+          })
         )
       )
       .toBe(true);
+
+    await page.mouse.move(4, 2); // keep pointer off the marquee track so hover-pause stays off
+    const pictorialTrack = page.getByTestId("pictorial-track");
+    const pictorialStartX = await pictorialTrack.evaluate((el) => el.getBoundingClientRect().x);
+    await expect
+      .poll(async () => pictorialTrack.evaluate((el) => el.getBoundingClientRect().x), { timeout: 6000, intervals: [200, 300, 400] })
+      .not.toBe(pictorialStartX);
 
     // Hero is cardless — no info/Order card below the floating image.
     await expect(page.locator('[data-testid="hero-section"] [data-testid="hero-add-dish"]')).toHaveCount(0);

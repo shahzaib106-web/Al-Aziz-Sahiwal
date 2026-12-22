@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef } from "react";
+import { usePathname } from "next/navigation";
 import { ShoppingBag } from "lucide-react";
 import { useCartStore } from "@/features/cart/store";
 import { useModalA11y } from "@/components/ui/use-dialog-a11y";
@@ -9,6 +10,7 @@ import { formatPkr } from "@/lib/pricing/pricing";
 import { CartPanel } from "./cart-panel";
 
 export function CartDrawer() {
+  const pathname = usePathname();
   const isOpen = useCartStore((s) => s.isOpen);
   const closeCart = useCartStore((s) => s.closeCart);
   const items = useCartStore((s) => s.items);
@@ -18,7 +20,7 @@ export function CartDrawer() {
 
   const count = items.reduce((sum, i) => sum + i.quantity, 0);
   const subtotal = items.reduce((sum, i) => sum + i.unitPricePkr * i.quantity, 0);
-  const showMobileBar = hydrated && count > 0 && !isOpen;
+  const showMobileBar = hydrated && count > 0 && !isOpen && pathname !== "/checkout";
 
   return (
     <>

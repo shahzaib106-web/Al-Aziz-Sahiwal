@@ -47,7 +47,7 @@ export function DishCard({ item, onSelect }: DishCardProps) {
       </button>
 
       <div className="flex min-w-0 flex-1 flex-col p-2.5 sm:p-3">
-        <div className="flex items-center justify-between gap-1.5 text-[10px] font-semibold uppercase tracking-wide text-brand-muted">
+        <div className="flex items-center justify-between gap-1.5 text-[11px] font-semibold text-brand-muted">
           <span className="truncate">{item.categoryNameEn || item.categorySlug}</span>
           {item.badge ? (
             <span className="shrink-0 rounded-full bg-brand-yellow/50 px-1.5 py-0.5 text-[9px] font-bold normal-case tracking-normal text-brand-ink">
@@ -63,6 +63,7 @@ export function DishCard({ item, onSelect }: DishCardProps) {
         <h3 className="mt-0.5 font-serif text-sm font-semibold leading-snug text-brand-ink sm:text-base">
           <button
             type="button"
+            tabIndex={-1}
             onClick={() => onSelect(item)}
             className="line-clamp-2 text-left hover:text-brand-red"
           >
@@ -70,7 +71,7 @@ export function DishCard({ item, onSelect }: DishCardProps) {
           </button>
         </h3>
 
-        <p dir="rtl" lang="ur" className="line-clamp-1 font-urdu text-xs leading-snug text-brand-red-deep">
+        <p dir="rtl" lang="ur" className="mt-0.5 text-left font-urdu text-xs text-brand-red-deep sm:text-[13px]">
           {item.nameUr}
         </p>
 
@@ -88,7 +89,7 @@ export function DishCard({ item, onSelect }: DishCardProps) {
             onClick={() => onSelect(item)}
             data-testid={`open-dish-${item.id}`}
             disabled={!item.isAvailable}
-            className="btn-3d-red inline-flex min-h-[36px] shrink-0 items-center gap-1 rounded-full bg-brand-red px-3 text-xs font-bold text-white hover:bg-brand-red-dark disabled:cursor-not-allowed disabled:bg-brand-line sm:min-h-[40px]"
+            className="btn-3d-red inline-flex min-h-[38px] shrink-0 items-center gap-1 rounded-full bg-brand-red px-3 text-xs font-bold text-white hover:bg-brand-red-dark disabled:cursor-not-allowed disabled:bg-brand-line disabled:shadow-none sm:min-h-[40px]"
           >
             <Plus className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
             {item.isAvailable ? (portionTags.length > 1 ? "Choose" : "Order") : "Sold out"}
