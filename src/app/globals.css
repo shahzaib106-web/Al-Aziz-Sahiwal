@@ -249,6 +249,7 @@ section[id] {
   .testimonial-marquee-track {
     animation: testimonialMarquee 44s linear infinite;
   }
+  /* 12 photos (2x the 6-review group length) at 2x 44s duration = identical px/sec speed to reviews */
   .pictorial-marquee-track {
     animation: testimonialMarquee 88s linear infinite;
   }

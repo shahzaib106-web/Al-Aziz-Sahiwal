@@ -87,9 +87,9 @@ function PictorialCard({ photo, withTestId }: { photo: PictorialPhoto; withTestI
   return (
     <figure
       data-testid={withTestId ? "pictorial-card" : undefined}
-      className="card-3d flex w-[250px] shrink-0 flex-col rounded-2xl p-2 sm:w-[300px] sm:p-2.5"
+      className="card-3d flex w-[260px] shrink-0 flex-col rounded-2xl p-2 sm:w-[300px] sm:p-2.5"
     >
-      <div className="relative aspect-[3/2] w-full overflow-hidden rounded-xl bg-brand-cream">
+      <div className="relative h-[205px] w-full overflow-hidden rounded-xl bg-brand-cream sm:h-[245px]">
         <Image
           src={photo.src}
           alt={photo.alt}
